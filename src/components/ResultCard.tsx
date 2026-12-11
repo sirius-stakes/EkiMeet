@@ -78,6 +78,25 @@ export function ResultCard({ result, rank, routeScale, compareNote, meetTime }: 
           </div>
         </div>
 
+        <div className="mt-3 flex flex-wrap items-center gap-1.5">
+          {result.purposeCounts.map((item) => (
+            <span
+              key={item.purposeId}
+              className="inline-flex items-center rounded-md border border-line bg-canvas px-2 py-1 text-[11px] text-ink"
+            >
+              <span className="text-muted">{item.label}</span>
+              <span className="ml-1 font-num tabular-nums font-medium">約{item.count}件</span>
+            </span>
+          ))}
+          <span className="inline-flex items-center rounded-md border border-line bg-canvas px-2 py-1 text-[11px] text-ink">
+            <span className="text-muted">街の充実度</span>
+            <span className="ml-1 font-num tabular-nums font-medium text-signal">{result.commercialGrade}</span>
+          </span>
+          {result.isFallback ? (
+            <span className="text-[11px] text-muted">※一部条件の施設が少なめ</span>
+          ) : null}
+        </div>
+
         <div className="mt-3 flex flex-wrap items-center gap-2">
           <a
             href={mapUrl}
@@ -175,17 +194,36 @@ export function ResultCard({ result, rank, routeScale, compareNote, meetTime }: 
               </ul>
             </div>
 
-            {result.spots.length > 0 ? (
+            {result.matchedFacilities.length > 0 ? (
               <div>
-                <p className="text-[11px] font-medium text-ink">周辺の定番スポット</p>
+                <p className="text-[11px] font-medium text-ink">目的に合うスポット</p>
                 <div className="mt-1.5 flex flex-wrap gap-1.5">
-                  {result.spots.slice(0, 5).map((spot) => (
+                  {result.matchedFacilities.slice(0, 6).map((spot) => (
                     <a
                       key={spot}
                       href={spotSearchUrl(result.station, spot)}
                       target="_blank"
                       rel="noreferrer"
                       className="rounded-md border border-line bg-surface px-2 py-1 text-[11px] text-muted hover:border-ink hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-signal"
+                    >
+                      {spot}
+                    </a>
+                  ))}
+                </div>
+              </div>
+            ) : null}
+
+            {result.aroundFacilities.length > 0 ? (
+              <div>
+                <p className="text-[11px] font-medium text-ink">周辺スポット</p>
+                <div className="mt-1.5 flex flex-wrap gap-1.5">
+                  {result.aroundFacilities.slice(0, 6).map((spot) => (
+                    <a
+                      key={spot}
+                      href={spotSearchUrl(result.station, spot)}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="rounded-md border border-line bg-canvas px-2 py-1 text-[11px] text-muted hover:border-ink hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-signal"
                     >
                       {spot}
                     </a>

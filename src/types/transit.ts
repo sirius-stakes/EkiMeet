@@ -7,7 +7,7 @@ export type PurposeId =
   | 'shopping'
   | 'park'
 
-export type PriorityMode = 'balance' | 'fastest' | 'fewest_transfers'
+export type PriorityMode = 'balance' | 'fastest' | 'fewest_transfers' | 'richness'
 
 export type SearchMode = 'recommend' | 'compare'
 
@@ -97,6 +97,16 @@ export interface StationEvaluation {
   /** 選択用途に該当する実在スポット名 */
   spots: string[]
   reason: string
+  /** 選択した各用途の周辺施設件数目安 */
+  purposeCounts: { purposeId: PurposeId; label: string; count: number }[]
+  /** 街の商業・寄り道充実度ランク */
+  commercialGrade: 'S' | 'A' | 'B' | 'C'
+  /** 選択した用途に直接合致する施設名リスト */
+  matchedFacilities: string[]
+  /** 選択用途以外の大型商業施設・寄り道スポット */
+  aroundFacilities: string[]
+  /** 最低件数フィルタを緩めて補完した駅の場合 true */
+  isFallback?: boolean
 }
 
 export interface SearchRequest {

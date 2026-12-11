@@ -24,10 +24,12 @@ export const PRIORITY_LABELS: Record<PriorityMode, string> = {
   balance: 'バランス重視',
   fastest: '時間最短',
   fewest_transfers: '乗換少なめ',
+  richness: '充実度重視',
 }
 
 export const PRIORITY_OPTIONS: { id: PriorityMode; label: string }[] = [
   { id: 'balance', label: PRIORITY_LABELS.balance },
   { id: 'fastest', label: PRIORITY_LABELS.fastest },
   { id: 'fewest_transfers', label: PRIORITY_LABELS.fewest_transfers },
+  { id: 'richness', label: PRIORITY_LABELS.richness },
 ]

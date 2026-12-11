@@ -12,7 +12,7 @@ export interface ShareState {
 }
 
 const SEARCH_MODES: SearchMode[] = ['recommend', 'compare']
-const PRIORITIES: PriorityMode[] = ['balance', 'fastest', 'fewest_transfers']
+const PRIORITIES: PriorityMode[] = ['balance', 'fastest', 'fewest_transfers', 'richness']
 const PURPOSE_IDS: PurposeId[] = [
   'izakaya',
   'cafe_lunch',

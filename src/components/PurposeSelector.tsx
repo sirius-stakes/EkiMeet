@@ -78,7 +78,7 @@ export function PurposeSelector({
         <div
           role="group"
           aria-label="決め方の基準"
-          className="mt-3 grid grid-cols-3 gap-1 rounded-md border border-line bg-canvas p-1"
+          className="mt-3 grid grid-cols-2 gap-1 rounded-md border border-line bg-canvas p-1 sm:grid-cols-4"
         >
           {PRIORITY_OPTIONS.map((option) => {
             const selected = priority === option.id
@@ -102,7 +102,9 @@ export function PurposeSelector({
             ? '移動時間の平均と最大時間差の両方を重視します。'
             : priority === 'fastest'
               ? '全員の平均移動時間が短くなる駅を優先します。'
-              : '乗り換えの負担を強く抑えて選びます。'}
+              : priority === 'fewest_transfers'
+                ? '乗り換えの負担を強く抑えて選びます。'
+                : '周辺施設の充実度と目的達成しやすさを最も重視します。'}
         </p>
       </div>
 

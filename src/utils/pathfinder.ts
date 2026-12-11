@@ -17,6 +17,7 @@ const TRANSFER_PENALTY: Record<PriorityMode, number> = {
   balance: 5,
   fastest: 3,
   fewest_transfers: 15,
+  richness: 4,
 }
 
 const PURPOSE_IDS: PurposeId[] = [
@@ -53,6 +54,7 @@ interface ScoredStation {
   evaluation: StationEvaluation
   memberCosts: number[]
   combinedScore: number
+  commercialScore: number
 }
 
 class MinHeap {
@@ -325,6 +327,123 @@ function round1(value: number): number {
   return Math.round(value * 10) / 10
 }
 
+function computeCommercialScore(data: TransitData, station: Station): number {
+  const osm = data.osmStats[station.id]
+  const totalOsm = PURPOSE_IDS.reduce((sum, purpose) => sum + (osm?.[purpose] ?? 0), 0)
+  const maxTotalOsm = Math.max(
+    1,
+    ...data.stations.map((s) =>
+      PURPOSE_IDS.reduce((sum, purpose) => sum + (data.osmStats[s.id]?.[purpose] ?? 0), 0),
+    ),
+  )
+  const osmScore = (Math.log1p(totalOsm) / Math.log1p(maxTotalOsm)) * 3.5
+
+  const curated = data.curatedSpots[station.id]
+  const curatedCount = Object.values(curated?.facilities ?? {}).flat().length
+  const maxCurated = Math.max(
+    1,
+    ...data.stations.map(
+      (s) => Object.values(data.curatedSpots[s.id]?.facilities ?? {}).flat().length,
+    ),
+  )
+  const curatedScore = (Math.log1p(curatedCount) / Math.log1p(maxCurated)) * 1.0
+
+  const passengerScore = (6 - station.passengerRank) * 0.3
+
+  return Math.round(Math.min(5, osmScore + curatedScore + passengerScore) * 100) / 100
+}
+
+function commercialGradeFromScore(score: number): 'S' | 'A' | 'B' | 'C' {
+  if (score >= 4.2) return 'S'
+  if (score >= 3.2) return 'A'
+  if (score >= 2.0) return 'B'
+  return 'C'
+}
+
+function collectMatchedFacilities(
+  data: TransitData,
+  stationId: string,
+  purposes: PurposeId[],
+): string[] {
+  const curated = data.curatedSpots[stationId]
+  const facilities: string[] = []
+  for (const purpose of purposes) {
+    for (const facility of curated?.facilities[purpose] ?? []) {
+      if (!facilities.includes(facility)) facilities.push(facility)
+    }
+  }
+  return facilities
+}
+
+function collectAroundFacilities(
+  data: TransitData,
+  stationId: string,
+  purposes: PurposeId[],
+): string[] {
+  const curated = data.curatedSpots[stationId]
+  if (!curated) return []
+  const selected = new Set(purposes)
+  const facilities: string[] = []
+  for (const [purpose, list] of Object.entries(curated.facilities)) {
+    if (selected.has(purpose as PurposeId)) continue
+    for (const facility of list ?? []) {
+      if (!facilities.includes(facility)) facilities.push(facility)
+    }
+  }
+  return facilities
+}
+
+function computePurposeCounts(
+  data: TransitData,
+  stationId: string,
+  purposes: PurposeId[],
+): { purposeId: PurposeId; label: string; count: number }[] {
+  return purposes.map((purpose) => ({
+    purposeId: purpose,
+    label: PURPOSE_LABELS[purpose],
+    count: data.osmStats[stationId]?.[purpose] ?? 0,
+  }))
+}
+
+function curatedFacilityCount(
+  data: TransitData,
+  stationId: string,
+  purpose: PurposeId,
+): number {
+  return data.curatedSpots[stationId]?.facilities[purpose]?.length ?? 0
+}
+
+function meetsMinimumFacilityFilter(
+  data: TransitData,
+  stationId: string,
+  purposes: PurposeId[],
+): boolean {
+  return purposes.every((purpose) => {
+    const count = data.osmStats[stationId]?.[purpose] ?? 0
+    const curatedCount = curatedFacilityCount(data, stationId, purpose)
+    if (purpose === 'izakaya' || purpose === 'cafe_lunch') {
+      return count >= 5
+    }
+    if (purpose === 'karaoke' || purpose === 'amusement' || purpose === 'shopping' || purpose === 'park') {
+      return count >= 2 || curatedCount >= 1
+    }
+    // cinema
+    return count >= 1 || curatedCount >= 1
+  })
+}
+
+function meetsFallbackFilter(
+  data: TransitData,
+  stationId: string,
+  purposes: PurposeId[],
+): boolean {
+  return purposes.every((purpose) => {
+    const count = data.osmStats[stationId]?.[purpose] ?? 0
+    const curatedCount = curatedFacilityCount(data, stationId, purpose)
+    return count + curatedCount >= 1
+  })
+}
+
 function buildEvaluation(
   data: TransitData,
   stationMap: Map<string, Station>,
@@ -361,6 +480,8 @@ function buildEvaluation(
 
   const purposeScores = computePurposeScores(data, station, purposes, maxCounts)
   const combinedScore = combinePurposeScores(purposeScores, purposes)
+  const commercialScore = computeCommercialScore(data, station)
+  const commercialGrade = commercialGradeFromScore(commercialScore)
   const averageCost = mean(memberCosts)
   const maxCostDifference = Math.max(...memberCosts) - Math.min(...memberCosts)
   const memberMinutes = routes.map((route) => route.totalMinutes)
@@ -370,11 +491,14 @@ function buildEvaluation(
 
   let totalCost: number
   if (priority === 'balance') {
-    totalCost = averageCost + maxCostDifference * 0.6 - combinedScore * 4
+    totalCost = averageCost + maxCostDifference * 0.6 - combinedScore * 7 - commercialScore * 3
   } else if (priority === 'fastest') {
-    totalCost = averageCost - combinedScore * 3
+    totalCost = averageCost - combinedScore * 5 - commercialScore * 2
+  } else if (priority === 'fewest_transfers') {
+    totalCost = averageCost + maxCostDifference * 0.4 - combinedScore * 5 - commercialScore * 2
   } else {
-    totalCost = averageCost + maxCostDifference * 0.4 - combinedScore * 3
+    // richness
+    totalCost = averageCost * 0.6 + maxCostDifference * 0.3 - combinedScore * 11 - commercialScore * 6
   }
 
   return {
@@ -390,9 +514,14 @@ function buildEvaluation(
       purposeScores,
       spots: collectSpots(data, station.id, purposes),
       reason: '',
+      purposeCounts: computePurposeCounts(data, station.id, purposes),
+      commercialGrade,
+      matchedFacilities: collectMatchedFacilities(data, station.id, purposes),
+      aroundFacilities: collectAroundFacilities(data, station.id, purposes),
     },
     memberCosts,
     combinedScore,
+    commercialScore,
   }
 }
 
@@ -408,12 +537,21 @@ function makeRecommendReason(
   const average = Math.round(evaluation.averageMinutes)
   const difference = Math.round(evaluation.maxTimeDifference)
   const transfers = evaluation.averageTransfers
-  const spotLead = evaluation.spots.length > 0 ? `${purposeLabel(purposes)}向けの定番スポットが${evaluation.spots.length}件。` : ''
+  const countsText = evaluation.purposeCounts
+    .map((item) => `${item.label}約${item.count}件`)
+    .join('・')
+  const gradeText = `街の充実度${evaluation.commercialGrade}ランク`
+  const matchedLead =
+    evaluation.matchedFacilities.length > 0
+      ? `${purposeLabel(purposes)}向けの定番スポットが${evaluation.matchedFacilities.length}件。`
+      : ''
   const transferText = transfers > 0 ? `平均乗換${round1(transfers)}回。` : '全員が乗換なしで集合できます。'
+  const fallbackText = evaluation.isFallback ? '（※一部条件の施設が少なめ）' : ''
+  const lead = `${countsText}、${gradeText}。${matchedLead}`
   if (rank === 1) {
-    return `${spotLead}平均${average}分、最大時間差${difference}分。${transferText}最もバランスの良い集合駅です。`
+    return `${lead}平均${average}分、最大時間差${difference}分。${transferText}最もバランスの良い集合駅です。${fallbackText}`
   }
-  return `${spotLead}平均${average}分、最大時間差${difference}分。${transferText}上位候補のひとつです。`
+  return `${lead}平均${average}分、最大時間差${difference}分。${transferText}上位候補のひとつです。${fallbackText}`
 }
 
 function makeCompareReason(first: StationEvaluation, second: StationEvaluation, priority: PriorityMode): string {
@@ -472,7 +610,7 @@ export function searchStations(data: TransitData, request: SearchRequest): Searc
   if (!['recommend', 'compare'].includes(request.mode)) {
     throw new Error(`不正な検索モード: ${request.mode}`)
   }
-  if (!['balance', 'fastest', 'fewest_transfers'].includes(request.priority)) {
+  if (!['balance', 'fastest', 'fewest_transfers', 'richness'].includes(request.priority)) {
     throw new Error(`不正な優先モード: ${request.priority}`)
   }
 
@@ -527,7 +665,7 @@ export function searchStations(data: TransitData, request: SearchRequest): Searc
     const scored = candidates.map(evaluate)
     for (const item of scored) {
       const evaluation = item.evaluation
-      if (request.priority === 'balance') {
+      if (request.priority === 'balance' || request.priority === 'richness') {
         evaluation.totalCost = round1(evaluation.averageCost + evaluation.maxTimeDifference * 0.6)
       } else if (request.priority === 'fastest') {
         evaluation.totalCost = round1(evaluation.averageCost)
@@ -556,11 +694,31 @@ export function searchStations(data: TransitData, request: SearchRequest): Searc
     }
   }
 
-  const scored = data.stations
-    .map(evaluate)
-    .filter((item) => request.purposes.every((purpose) => (item.evaluation.purposeScores[purpose] ?? 0) >= 1))
+  const allScored = data.stations.map(evaluate)
+
+  const firstCandidates = allScored
+    .filter((item) => meetsMinimumFacilityFilter(data, item.evaluation.candidateStationId, request.purposes))
     .sort((a, b) => a.evaluation.totalCost - b.evaluation.totalCost)
     .slice(0, 5)
+
+  let scored = firstCandidates
+  if (firstCandidates.length < 5) {
+    const selectedIds = new Set(firstCandidates.map((item) => item.evaluation.candidateStationId))
+    const needed = 5 - firstCandidates.length
+    const fallbackCandidates = allScored
+      .filter(
+        (item) =>
+          !selectedIds.has(item.evaluation.candidateStationId) &&
+          meetsFallbackFilter(data, item.evaluation.candidateStationId, request.purposes),
+      )
+      .sort((a, b) => a.evaluation.totalCost - b.evaluation.totalCost)
+      .slice(0, needed)
+      .map((item) => {
+        item.evaluation.isFallback = true
+        return item
+      })
+    scored = [...firstCandidates, ...fallbackCandidates]
+  }
 
   const results = scored.map((item, index) => {
     item.evaluation.reason = makeRecommendReason(item.evaluation, request.purposes, index + 1)
