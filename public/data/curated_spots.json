@@ -1,0 +1,2996 @@
+{
+  "shinjuku": {
+    "facilities": {
+      "izakaya": [
+        "新宿思い出横丁",
+        "新宿ゴールデン街",
+        "ルミネ新宿"
+      ],
+      "cafe_lunch": [
+        "伊勢丹新宿店",
+        "NEWoMan新宿",
+        "ルミネ新宿"
+      ],
+      "karaoke": [
+        "カラオケ館 新宿本店"
+      ],
+      "cinema": [
+        "TOHOシネマズ新宿",
+        "新宿バルト9"
+      ],
+      "amusement": [
+        "東京ミステリーサーカス",
+        "新宿東宝ビル ゴジラヘッド"
+      ],
+      "shopping": [
+        "伊勢丹新宿店",
+        "ルミネ新宿",
+        "NEWoMan新宿",
+        "ビックカメラ新宿西口店"
+      ],
+      "park": [
+        "新宿御苑",
+        "新宿中央公園"
+      ]
+    },
+    "tags": [
+      "ターミナル",
+      "商業集積",
+      "夜の街"
+    ],
+    "bonusScores": {
+      "izakaya": 1.04,
+      "cafe_lunch": 0.94,
+      "karaoke": 0.6,
+      "cinema": 0.82,
+      "amusement": 0.72,
+      "shopping": 1.26,
+      "park": 0.72
+    }
+  },
+  "shibuya": {
+    "facilities": {
+      "izakaya": [
+        "渋谷横丁",
+        "渋谷センター街"
+      ],
+      "cafe_lunch": [
+        "渋谷ヒカリエ",
+        "渋谷スクランブルスクエア",
+        "SHIBUYA109"
+      ],
+      "karaoke": [
+        "カラオケ館 渋谷センター街本店"
+      ],
+      "cinema": [
+        "TOHOシネマズ渋谷",
+        "ユーロスペース"
+      ],
+      "amusement": [
+        "渋谷スカイ",
+        "MAGNET by SHIBUYA109"
+      ],
+      "shopping": [
+        "渋谷スクランブルスクエア",
+        "SHIBUYA109",
+        "渋谷ヒカリエ",
+        "渋谷マークシティ"
+      ],
+      "park": [
+        "代々木公園",
+        "宮下公園"
+      ]
+    },
+    "tags": [
+      "若者文化",
+      "商業集積",
+      "スクランブル交差点"
+    ],
+    "bonusScores": {
+      "izakaya": 0.72,
+      "cafe_lunch": 0.94,
+      "karaoke": 0.5,
+      "cinema": 0.82,
+      "amusement": 0.72,
+      "shopping": 1.26,
+      "park": 0.72
+    }
+  },
+  "ikebukuro": {
+    "facilities": {
+      "cafe_lunch": [
+        "サンシャインシティ",
+        "東武百貨店",
+        "西武池袋本店"
+      ],
+      "karaoke": [
+        "カラオケ館 池袋東口本店"
+      ],
+      "cinema": [
+        "池袋HUMAXシネマズ",
+        "グランドシネマサンシャイン"
+      ],
+      "amusement": [
+        "サンシャイン60展望台",
+        "サンシャイン水族館",
+        "ラウンドワン池袋"
+      ],
+      "shopping": [
+        "サンシャインシティ",
+        "東武百貨店",
+        "西武池袋本店",
+        "アニメイト池袋本店",
+        "ビックカメラ池袋本店"
+      ],
+      "park": [
+        "池袋西口公園",
+        "南池袋公園"
+      ]
+    },
+    "tags": [
+      "サブカル",
+      "商業集積",
+      "ターミナル",
+      "夜の街"
+    ],
+    "bonusScores": {
+      "izakaya": 0.1,
+      "cafe_lunch": 0.94,
+      "karaoke": 0.6,
+      "cinema": 0.82,
+      "amusement": 0.94,
+      "shopping": 1.48,
+      "park": 0.72
+    }
+  },
+  "ueno": {
+    "facilities": {
+      "izakaya": [
+        "アメ横",
+        "大統領 上野本店"
+      ],
+      "cafe_lunch": [
+        "アトレ上野",
+        "上野マルイ"
+      ],
+      "cinema": [
+        "TOHOシネマズ上野"
+      ],
+      "amusement": [
+        "上野動物園",
+        "国立科学博物館",
+        "東京国立博物館"
+      ],
+      "shopping": [
+        "アメ横",
+        "アトレ上野",
+        "松坂屋上野店",
+        "上野マルイ"
+      ],
+      "park": [
+        "上野恩賜公園",
+        "不忍池"
+      ]
+    },
+    "tags": [
+      "観光",
+      "博物館",
+      "下町"
+    ],
+    "bonusScores": {
+      "izakaya": 0.72,
+      "cafe_lunch": 0.8,
+      "cinema": 0.5,
+      "amusement": 0.94,
+      "shopping": 1.16,
+      "park": 0.8
+    }
+  },
+  "akihabara": {
+    "facilities": {
+      "izakaya": [
+        "秋葉原ガード下",
+        "秋葉原電気街"
+      ],
+      "cafe_lunch": [
+        "アトレ秋葉原",
+        "秋葉原UDX"
+      ],
+      "cinema": [
+        "秋葉原UDXシアター"
+      ],
+      "amusement": [
+        "ヨドバシAkiba",
+        "秋葉原ラジオ会館",
+        "ゲーマーズ本店",
+        "メロンブックス秋葉原店"
+      ],
+      "shopping": [
+        "ヨドバシAkiba",
+        "秋葉原UDX",
+        "アトレ秋葉原",
+        "秋葉原ラジオ会館"
+      ],
+      "park": [
+        "外神田公園",
+        "秋葉原公園"
+      ]
+    },
+    "tags": [
+      "電気街",
+      "サブカル",
+      "オタク文化"
+    ],
+    "bonusScores": {
+      "izakaya": 0.72,
+      "cafe_lunch": 0.72,
+      "cinema": 0.5,
+      "amusement": 1.16,
+      "shopping": 1.16,
+      "park": 0.72
+    }
+  },
+  "tokyo": {
+    "facilities": {
+      "izakaya": [
+        "東京駅一番街",
+        "八重洲地下街"
+      ],
+      "cafe_lunch": [
+        "KITTE丸の内",
+        "丸ビル",
+        "新丸ビル"
+      ],
+      "cinema": [
+        "丸の内ピカデリー",
+        "TOHOシネマズ日比谷"
+      ],
+      "amusement": [
+        "東京駅丸の内駅舎",
+        "皇居外苑",
+        "三菱一号館美術館"
+      ],
+      "shopping": [
+        "大丸東京店",
+        "KITTE丸の内",
+        "丸ビル",
+        "新丸ビル",
+        "東京駅一番街"
+      ],
+      "park": [
+        "皇居外苑",
+        "和田倉噴水公園"
+      ]
+    },
+    "tags": [
+      "ターミナル",
+      "オフィス街",
+      "観光"
+    ],
+    "bonusScores": {
+      "izakaya": 0.72,
+      "cafe_lunch": 1.02,
+      "cinema": 0.72,
+      "amusement": 0.94,
+      "shopping": 1.38,
+      "park": 0.8
+    }
+  },
+  "shinagawa": {
+    "facilities": {
+      "izakaya": [
+        "品川プリンスホテル"
+      ],
+      "cafe_lunch": [
+        "アトレ品川",
+        "品川シーズンテラス"
+      ],
+      "cinema": [
+        "T・ジョイ品川"
+      ],
+      "amusement": [
+        "マクセルアクアパーク品川",
+        "品川プリンスホテル"
+      ],
+      "shopping": [
+        "アトレ品川",
+        "品川シーズンテラス"
+      ],
+      "park": [
+        "高輪公園",
+        "品川中央公園"
+      ]
+    },
+    "tags": [
+      "ターミナル",
+      "水族館",
+      "ホテル"
+    ],
+    "bonusScores": {
+      "izakaya": 0.5,
+      "cafe_lunch": 0.72,
+      "cinema": 0.5,
+      "amusement": 0.72,
+      "shopping": 0.72,
+      "park": 0.72
+    }
+  },
+  "kitasenju": {
+    "facilities": {
+      "izakaya": [
+        "北千住飲み屋横丁",
+        "千住ほんちょう商店街"
+      ],
+      "cafe_lunch": [
+        "北千住マルイ",
+        "ルミネ北千住"
+      ],
+      "amusement": [
+        "荒川河川敷",
+        "千住ほんちょう商店街"
+      ],
+      "shopping": [
+        "北千住マルイ",
+        "ルミネ北千住",
+        "千住ほんちょう商店街"
+      ],
+      "park": [
+        "荒川河川敷",
+        "北千住公園"
+      ]
+    },
+    "tags": [
+      "学生街",
+      "下町",
+      "乗換"
+    ],
+    "bonusScores": {
+      "izakaya": 0.84,
+      "cafe_lunch": 0.78,
+      "karaoke": 0.12,
+      "amusement": 0.72,
+      "shopping": 0.94,
+      "park": 0.72
+    }
+  },
+  "kinshicho": {
+    "facilities": {
+      "cafe_lunch": [
+        "錦糸町マルイ",
+        "アルカキット錦糸町"
+      ],
+      "cinema": [
+        "TOHOシネマズ錦糸町"
+      ],
+      "amusement": [
+        "錦糸公園",
+        "すみだ北斎美術館"
+      ],
+      "shopping": [
+        "錦糸町マルイ",
+        "アルカキット錦糸町",
+        "錦糸町パルコ",
+        "オリナス錦糸町"
+      ],
+      "park": [
+        "錦糸公園",
+        "大横川親水公園"
+      ]
+    },
+    "tags": [
+      "商業",
+      "下町",
+      "美術館"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.72,
+      "cinema": 0.6,
+      "amusement": 0.72,
+      "shopping": 1.26,
+      "park": 0.72
+    }
+  },
+  "oshiage": {
+    "facilities": {
+      "izakaya": [
+        "東京ソラマチ"
+      ],
+      "cafe_lunch": [
+        "東京ソラマチ"
+      ],
+      "cinema": [
+        "TOHOシネマズ ソラマチ"
+      ],
+      "amusement": [
+        "東京スカイツリー",
+        "すみだ水族館",
+        "コニカミノルタプラネタリウム"
+      ],
+      "shopping": [
+        "東京ソラマチ",
+        "東京スカイツリー"
+      ],
+      "park": [
+        "隅田公園",
+        "大横川親水公園"
+      ]
+    },
+    "tags": [
+      "観光",
+      "タワー",
+      "商業"
+    ],
+    "bonusScores": {
+      "izakaya": 0.5,
+      "cafe_lunch": 0.58,
+      "cinema": 0.6,
+      "amusement": 0.94,
+      "shopping": 0.82,
+      "park": 0.8
+    }
+  },
+  "otemachi": {
+    "facilities": {
+      "izakaya": [
+        "大手町プレイス",
+        "OOTEMORI"
+      ],
+      "cafe_lunch": [
+        "丸ビル",
+        "新丸ビル",
+        "KITTE丸の内"
+      ],
+      "shopping": [
+        "OOTEMORI",
+        "丸ビル",
+        "新丸ビル"
+      ],
+      "park": [
+        "皇居外苑",
+        "和田倉噴水公園"
+      ]
+    },
+    "tags": [
+      "オフィス街",
+      "ビジネス"
+    ],
+    "bonusScores": {
+      "izakaya": 0.72,
+      "cafe_lunch": 0.94,
+      "shopping": 0.94,
+      "park": 0.72
+    }
+  },
+  "roppongi": {
+    "facilities": {
+      "izakaya": [
+        "六本木けやき坂通り",
+        "六本木ヒルズ"
+      ],
+      "cafe_lunch": [
+        "六本木ヒルズ",
+        "東京ミッドタウン"
+      ],
+      "cinema": [
+        "TOHOシネマズ六本木ヒルズ"
+      ],
+      "amusement": [
+        "森美術館",
+        "東京シティビュー",
+        "国立新美術館",
+        "サントリー美術館"
+      ],
+      "shopping": [
+        "六本木ヒルズ",
+        "東京ミッドタウン"
+      ],
+      "park": [
+        "檜町公園",
+        "六本木ヒルズ毛利庭園"
+      ]
+    },
+    "tags": [
+      "美術館",
+      "夜の街",
+      "国際"
+    ],
+    "bonusScores": {
+      "izakaya": 0.82,
+      "cafe_lunch": 0.72,
+      "karaoke": 0.1,
+      "cinema": 0.5,
+      "amusement": 1.16,
+      "shopping": 0.72,
+      "park": 0.72
+    }
+  },
+  "shimokitazawa": {
+    "facilities": {
+      "izakaya": [
+        "下北沢一番街商店街",
+        "下北沢東会"
+      ],
+      "cafe_lunch": [
+        "下北線路街",
+        "BONUS TRACK"
+      ],
+      "cinema": [
+        "下北沢トリウッド",
+        "本多劇場"
+      ],
+      "amusement": [
+        "本多劇場",
+        "ザ・スズナリ",
+        "下北沢REX"
+      ],
+      "shopping": [
+        "東洋百貨店",
+        "下北沢一番街商店街",
+        "下北線路街"
+      ],
+      "park": [
+        "下北沢公園",
+        "北沢川緑道"
+      ]
+    },
+    "tags": [
+      "古着",
+      "演劇",
+      "サブカル"
+    ],
+    "bonusScores": {
+      "izakaya": 0.72,
+      "cafe_lunch": 0.72,
+      "cinema": 0.72,
+      "amusement": 0.94,
+      "shopping": 0.94,
+      "park": 0.72
+    }
+  },
+  "kichijoji": {
+    "facilities": {
+      "izakaya": [
+        "ハモニカ横丁",
+        "口琴横丁",
+        "吉祥寺サンロード商店街"
+      ],
+      "cafe_lunch": [
+        "吉祥寺サンロード商店街",
+        "東急百貨店吉祥寺店"
+      ],
+      "cinema": [
+        "吉祥寺オデヲン",
+        "アップリンク吉祥寺"
+      ],
+      "amusement": [
+        "井の頭自然文化園",
+        "井の頭恩賜公園"
+      ],
+      "shopping": [
+        "吉祥寺サンロード商店街",
+        "東急百貨店吉祥寺店",
+        "京王百貨店吉祥寺店",
+        "ヨドバシカメラ吉祥寺"
+      ],
+      "park": [
+        "井の頭恩賜公園",
+        "井の頭自然文化園"
+      ]
+    },
+    "tags": [
+      "公園",
+      "商店街",
+      "住みたい街"
+    ],
+    "bonusScores": {
+      "izakaya": 0.94,
+      "cafe_lunch": 0.72,
+      "cinema": 0.72,
+      "amusement": 0.72,
+      "shopping": 1.16,
+      "park": 0.72
+    }
+  },
+  "takadanobaba": {
+    "facilities": {
+      "amusement": [
+        "早稲田大学",
+        "戸山公園"
+      ],
+      "park": [
+        "戸山公園",
+        "甘泉園公園"
+      ]
+    },
+    "tags": [
+      "学生街",
+      "大学"
+    ],
+    "bonusScores": {
+      "izakaya": 0.12,
+      "cafe_lunch": 0.06,
+      "karaoke": 0.12,
+      "amusement": 0.72,
+      "park": 0.72
+    }
+  },
+  "kanda": {
+    "facilities": {
+      "izakaya": [
+        "神田淡路町"
+      ],
+      "cafe_lunch": [
+        "かんだやぶそば"
+      ],
+      "shopping": [
+        "神田古書店街"
+      ],
+      "park": [
+        "神田明神",
+        "外濠公園"
+      ]
+    },
+    "tags": [
+      "ビジネス",
+      "古書店",
+      "下町"
+    ],
+    "bonusScores": {
+      "izakaya": 0.5,
+      "cafe_lunch": 0.5,
+      "shopping": 0.5,
+      "park": 0.72
+    }
+  },
+  "ochanomizu": {
+    "facilities": {
+      "cafe_lunch": [
+        "御茶ノ水ソラシティ"
+      ],
+      "shopping": [
+        "御茶ノ水楽器街",
+        "御茶ノ水ソラシティ"
+      ],
+      "park": [
+        "湯島聖堂",
+        "神田明神",
+        "外濠公園"
+      ]
+    },
+    "tags": [
+      "楽器",
+      "大学",
+      "文教"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.5,
+      "shopping": 0.72,
+      "park": 0.94
+    }
+  },
+  "ebisu": {
+    "facilities": {
+      "izakaya": [
+        "恵比寿横丁"
+      ],
+      "cafe_lunch": [
+        "恵比寿ガーデンプレイス",
+        "アトレ恵比寿"
+      ],
+      "cinema": [
+        "TOHOシネマズ恵比寿"
+      ],
+      "amusement": [
+        "東京都写真美術館",
+        "恵比寿ガーデンプレイス"
+      ],
+      "shopping": [
+        "アトレ恵比寿",
+        "恵比寿ガーデンプレイス"
+      ],
+      "park": [
+        "恵比寿公園",
+        "白金台の自然教育園"
+      ]
+    },
+    "tags": [
+      "ガーデンプレイス",
+      "写真美術館",
+      "飲食"
+    ],
+    "bonusScores": {
+      "izakaya": 0.5,
+      "cafe_lunch": 0.72,
+      "cinema": 0.5,
+      "amusement": 0.72,
+      "shopping": 0.72,
+      "park": 0.72
+    }
+  },
+  "nakameguro": {
+    "facilities": {
+      "izakaya": [
+        "中目黒高架下",
+        "目黒川沿い"
+      ],
+      "cafe_lunch": [
+        "スターバックス リザーブ ロースタリー東京",
+        "中目黒GT"
+      ],
+      "shopping": [
+        "中目黒GT",
+        "中目黒高架下"
+      ],
+      "park": [
+        "目黒川沿い桜並木",
+        "中目黒公園"
+      ]
+    },
+    "tags": [
+      "目黒川",
+      "カフェ",
+      "桜"
+    ],
+    "bonusScores": {
+      "izakaya": 0.72,
+      "cafe_lunch": 0.72,
+      "shopping": 0.72,
+      "park": 0.72
+    }
+  },
+  "harajuku": {
+    "facilities": {
+      "cafe_lunch": [
+        "東急プラザ表参道原宿",
+        "ラフォーレ原宿"
+      ],
+      "shopping": [
+        "竹下通り",
+        "ラフォーレ原宿",
+        "東急プラザ表参道原宿",
+        "キャットストリート"
+      ],
+      "park": [
+        "明治神宮",
+        "代々木公園"
+      ]
+    },
+    "tags": [
+      "ファッション",
+      "観光",
+      "竹下通り"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.8,
+      "shopping": 1.16,
+      "park": 0.8
+    }
+  },
+  "omotesando": {
+    "facilities": {
+      "izakaya": [
+        "表参道交差点"
+      ],
+      "cafe_lunch": [
+        "表参道ヒルズ",
+        "東急プラザ表参道原宿"
+      ],
+      "shopping": [
+        "表参道ヒルズ",
+        "東急プラザ表参道原宿",
+        "表参道の並木道"
+      ],
+      "park": [
+        "根津美術館",
+        "青山公園"
+      ]
+    },
+    "tags": [
+      "ファッション",
+      "建築",
+      "カフェ"
+    ],
+    "bonusScores": {
+      "izakaya": 0.5,
+      "cafe_lunch": 0.72,
+      "shopping": 0.94,
+      "park": 0.72
+    }
+  },
+  "ginza": {
+    "facilities": {
+      "izakaya": [
+        "有楽町ガード下"
+      ],
+      "cafe_lunch": [
+        "GINZA SIX",
+        "銀座三越",
+        "喫茶YOU",
+        "銀座ウエスト"
+      ],
+      "cinema": [
+        "TOHOシネマズ日比谷",
+        "丸の内ピカデリー"
+      ],
+      "amusement": [
+        "歌舞伎座",
+        "GINZA SIX",
+        "資生堂銀座ビル"
+      ],
+      "shopping": [
+        "GINZA SIX",
+        "銀座三越",
+        "松屋銀座",
+        "和光本館"
+      ],
+      "park": [
+        "日比谷公園",
+        "皇居外苑"
+      ]
+    },
+    "tags": [
+      "百貨店",
+      "高級",
+      "観光"
+    ],
+    "bonusScores": {
+      "izakaya": 0.5,
+      "cafe_lunch": 1.24,
+      "cinema": 0.72,
+      "amusement": 0.94,
+      "shopping": 1.16,
+      "park": 0.8
+    }
+  },
+  "yurakucho": {
+    "facilities": {
+      "izakaya": [
+        "有楽町ガード下"
+      ],
+      "cafe_lunch": [
+        "ルミネ有楽町",
+        "有楽町マリオン"
+      ],
+      "cinema": [
+        "TOHOシネマズ日比谷",
+        "丸の内ピカデリー"
+      ],
+      "amusement": [
+        "東京国際フォーラム",
+        "日比谷公園"
+      ],
+      "shopping": [
+        "ルミネ有楽町",
+        "有楽町マリオン",
+        "銀座インズ"
+      ],
+      "park": [
+        "日比谷公園",
+        "皇居外苑"
+      ]
+    },
+    "tags": [
+      "劇場",
+      "ガード下",
+      "商業"
+    ],
+    "bonusScores": {
+      "izakaya": 0.5,
+      "cafe_lunch": 0.72,
+      "cinema": 0.82,
+      "amusement": 0.72,
+      "shopping": 1.04,
+      "park": 0.72
+    }
+  },
+  "shimbashi": {
+    "facilities": {
+      "izakaya": [
+        "ニュー新橋ビル",
+        "新橋駅前ビル",
+        "新橋ガード下"
+      ],
+      "cafe_lunch": [
+        "ニュー新橋ビル",
+        "SL広場"
+      ],
+      "shopping": [
+        "ニュー新橋ビル",
+        "新橋駅前ビル"
+      ],
+      "park": [
+        "日比谷公園",
+        "芝公園"
+      ]
+    },
+    "tags": [
+      "サラリーマン",
+      "居酒屋",
+      "SL"
+    ],
+    "bonusScores": {
+      "izakaya": 1.04,
+      "cafe_lunch": 0.72,
+      "karaoke": 0.1,
+      "shopping": 0.72,
+      "park": 0.72
+    }
+  },
+  "hamamatsucho": {
+    "facilities": {
+      "izakaya": [
+        "大門"
+      ],
+      "cafe_lunch": [
+        "アトレ竹芝",
+        "ニューピア竹芝"
+      ],
+      "amusement": [
+        "東京タワー",
+        "増上寺",
+        "浜離宮恩賜庭園"
+      ],
+      "shopping": [
+        "アトレ竹芝",
+        "ニューピア竹芝"
+      ],
+      "park": [
+        "芝公園",
+        "浜離宮恩賜庭園",
+        "旧芝離宮恩賜庭園"
+      ]
+    },
+    "tags": [
+      "東京タワー",
+      "庭園",
+      "オフィス"
+    ],
+    "bonusScores": {
+      "izakaya": 0.5,
+      "cafe_lunch": 0.72,
+      "amusement": 0.94,
+      "shopping": 0.72,
+      "park": 0.94
+    }
+  },
+  "tamachi": {
+    "facilities": {
+      "amusement": [
+        "慶應義塾大学",
+        "芝浦中央公園"
+      ],
+      "park": [
+        "芝浦中央公園",
+        "三田台公園"
+      ]
+    },
+    "tags": [
+      "学生街",
+      "オフィス",
+      "大学"
+    ],
+    "bonusScores": {
+      "izakaya": 0.12,
+      "cafe_lunch": 0.06,
+      "karaoke": 0.12,
+      "amusement": 0.72,
+      "park": 0.72
+    }
+  },
+  "meguro": {
+    "facilities": {
+      "izakaya": [
+        "権之助坂"
+      ],
+      "cafe_lunch": [
+        "アトレ目黒"
+      ],
+      "amusement": [
+        "目黒寄生虫館",
+        "東京都庭園美術館",
+        "国立科学博物館附属自然教育園"
+      ],
+      "shopping": [
+        "アトレ目黒",
+        "目黒銀座商店街"
+      ],
+      "park": [
+        "目黒川沿い",
+        "自然教育園"
+      ]
+    },
+    "tags": [
+      "目黒川",
+      "美術館",
+      "住宅街"
+    ],
+    "bonusScores": {
+      "izakaya": 0.5,
+      "cafe_lunch": 0.5,
+      "amusement": 0.94,
+      "shopping": 0.72,
+      "park": 0.72
+    }
+  },
+  "gotanda": {
+    "facilities": {
+      "cafe_lunch": [
+        "五反田東急スクエア"
+      ],
+      "shopping": [
+        "五反田東急スクエア",
+        "五反田TOC"
+      ],
+      "park": [
+        "目黒川沿い",
+        "五反田公園"
+      ]
+    },
+    "tags": [
+      "下町",
+      "飲食",
+      "再開発"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.5,
+      "shopping": 0.72,
+      "park": 0.72
+    }
+  },
+  "osaki": {
+    "facilities": {
+      "izakaya": [
+        "大崎ニューシティ",
+        "ゲートシティ大崎"
+      ],
+      "cafe_lunch": [
+        "大崎ニューシティ",
+        "ゲートシティ大崎"
+      ],
+      "shopping": [
+        "大崎ニューシティ",
+        "ゲートシティ大崎",
+        "シンクパークタワー"
+      ],
+      "park": [
+        "目黒川沿い",
+        "大崎公園"
+      ]
+    },
+    "tags": [
+      "オフィス",
+      "再開発",
+      "ターミナル"
+    ],
+    "bonusScores": {
+      "izakaya": 0.72,
+      "cafe_lunch": 0.72,
+      "shopping": 0.94,
+      "park": 0.72
+    }
+  },
+  "nakano": {
+    "facilities": {
+      "izakaya": [
+        "中野サンモール商店街"
+      ],
+      "cafe_lunch": [
+        "中野ブロードウェイ",
+        "中野サンモール商店街"
+      ],
+      "amusement": [
+        "中野ブロードウェイ",
+        "まんだらけ中野店"
+      ],
+      "shopping": [
+        "中野ブロードウェイ",
+        "中野サンモール商店街",
+        "中野マルイ"
+      ],
+      "park": [
+        "中野四季の森公園",
+        "中野中央公園"
+      ]
+    },
+    "tags": [
+      "サブカル",
+      "ブロードウェイ",
+      "商店街"
+    ],
+    "bonusScores": {
+      "izakaya": 0.5,
+      "cafe_lunch": 0.72,
+      "amusement": 0.72,
+      "shopping": 0.94,
+      "park": 0.72
+    }
+  },
+  "koenji": {
+    "facilities": {
+      "izakaya": [
+        "高円寺純情商店街",
+        "高円寺パル商店街"
+      ],
+      "cafe_lunch": [
+        "高円寺純情商店街",
+        "高円寺ルック商店街"
+      ],
+      "amusement": [
+        "高円寺HIGH",
+        "ShowBoat"
+      ],
+      "shopping": [
+        "高円寺純情商店街",
+        "高円寺パル商店街",
+        "高円寺ルック商店街"
+      ],
+      "park": [
+        "高円寺中央公園",
+        "蚕糸の森公園"
+      ]
+    },
+    "tags": [
+      "古着",
+      "ライブハウス",
+      "商店街"
+    ],
+    "bonusScores": {
+      "izakaya": 0.72,
+      "cafe_lunch": 0.72,
+      "amusement": 0.72,
+      "shopping": 0.94,
+      "park": 0.72
+    }
+  },
+  "ogikubo": {
+    "facilities": {
+      "izakaya": [
+        "荻窪ラーメン街"
+      ],
+      "park": [
+        "善福寺川緑地",
+        "杉並区立中央図書館"
+      ]
+    },
+    "tags": [
+      "ラーメン",
+      "住宅街",
+      "商店街"
+    ],
+    "bonusScores": {
+      "izakaya": 0.5,
+      "park": 0.72
+    }
+  },
+  "akabane": {
+    "facilities": {
+      "izakaya": [
+        "赤羽一番街"
+      ],
+      "cafe_lunch": [
+        "ビーンズ赤羽",
+        "赤羽スズラン通り商店街"
+      ],
+      "shopping": [
+        "ビーンズ赤羽",
+        "赤羽スズラン通り商店街",
+        "赤羽一番街"
+      ],
+      "park": [
+        "赤羽公園",
+        "荒川河川敷"
+      ]
+    },
+    "tags": [
+      "居酒屋",
+      "下町",
+      "商店街"
+    ],
+    "bonusScores": {
+      "izakaya": 0.6,
+      "cafe_lunch": 0.72,
+      "karaoke": 0.1,
+      "shopping": 0.94,
+      "park": 0.72
+    }
+  },
+  "nippori": {
+    "facilities": {
+      "shopping": [
+        "日暮里繊維街",
+        "谷中銀座商店街"
+      ],
+      "park": [
+        "谷中霊園",
+        "上野桜木公園"
+      ]
+    },
+    "tags": [
+      "繊維街",
+      "谷中",
+      "下町"
+    ],
+    "bonusScores": {
+      "shopping": 0.72,
+      "park": 0.72
+    }
+  },
+  "sugamo": {
+    "facilities": {
+      "izakaya": [
+        "巣鴨地蔵通り商店街"
+      ],
+      "cafe_lunch": [
+        "巣鴨地蔵通り商店街",
+        "アトレヴィ巣鴨"
+      ],
+      "shopping": [
+        "巣鴨地蔵通り商店街",
+        "アトレヴィ巣鴨"
+      ],
+      "park": [
+        "とげぬき地蔵尊 高岩寺",
+        "六義園"
+      ]
+    },
+    "tags": [
+      "商店街",
+      "お年寄り",
+      "寺"
+    ],
+    "bonusScores": {
+      "izakaya": 0.5,
+      "cafe_lunch": 0.72,
+      "shopping": 0.72,
+      "park": 0.72
+    }
+  },
+  "iidabashi": {
+    "facilities": {
+      "izakaya": [
+        "神楽坂通り",
+        "神楽坂横丁"
+      ],
+      "cafe_lunch": [
+        "カナルカフェ",
+        "神楽坂 茶寮",
+        "神楽坂通り"
+      ],
+      "shopping": [
+        "神楽坂通り",
+        "ラムラ飯田橋"
+      ],
+      "park": [
+        "東京大神宮",
+        "外濠公園",
+        "善國寺"
+      ]
+    },
+    "tags": [
+      "神楽坂",
+      "カフェ",
+      "寺"
+    ],
+    "bonusScores": {
+      "izakaya": 0.72,
+      "cafe_lunch": 0.94,
+      "shopping": 0.72,
+      "park": 0.94
+    }
+  },
+  "ichigaya": {
+    "facilities": {
+      "cafe_lunch": [
+        "外濠公園"
+      ],
+      "amusement": [
+        "市ヶ谷フィッシュセンター",
+        "靖国神社"
+      ],
+      "park": [
+        "外濠公園",
+        "靖国神社"
+      ]
+    },
+    "tags": [
+      "釣り堀",
+      "大学",
+      "外濠"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.5,
+      "amusement": 0.72,
+      "park": 0.72
+    }
+  },
+  "yotsuya": {
+    "facilities": {
+      "shopping": [
+        "アトレ四谷"
+      ],
+      "park": [
+        "新宿御苑",
+        "外濠公園",
+        "迎賓館赤坂離宮"
+      ]
+    },
+    "tags": [
+      "上智大学",
+      "迎賓館",
+      "住宅街"
+    ],
+    "bonusScores": {
+      "shopping": 0.5,
+      "park": 0.94
+    }
+  },
+  "asakusa": {
+    "facilities": {
+      "izakaya": [
+        "ホッピー通り"
+      ],
+      "cafe_lunch": [
+        "浅草ROX",
+        "仲見世通り"
+      ],
+      "amusement": [
+        "浅草寺",
+        "浅草花やしき",
+        "雷門",
+        "仲見世通り"
+      ],
+      "shopping": [
+        "仲見世通り",
+        "浅草ROX",
+        "浅草エキミセ"
+      ],
+      "park": [
+        "隅田公園",
+        "吾妻橋"
+      ]
+    },
+    "tags": [
+      "観光",
+      "浅草寺",
+      "下町"
+    ],
+    "bonusScores": {
+      "izakaya": 0.5,
+      "cafe_lunch": 0.8,
+      "amusement": 1.16,
+      "shopping": 0.94,
+      "park": 0.8
+    }
+  },
+  "toyosu": {
+    "facilities": {
+      "cafe_lunch": [
+        "ららぽーと豊洲",
+        "豊洲市場"
+      ],
+      "cinema": [
+        "ユナイテッド・シネマ豊洲"
+      ],
+      "amusement": [
+        "チームラボプラネッツ",
+        "豊洲市場",
+        "キッザニア東京",
+        "豊洲PIT"
+      ],
+      "shopping": [
+        "ららぽーと豊洲",
+        "アーバンドック ららぽーと豊洲"
+      ],
+      "park": [
+        "豊洲公園",
+        "春海橋公園"
+      ]
+    },
+    "tags": [
+      "湾岸",
+      "市場",
+      "ららぽーと"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.72,
+      "cinema": 0.5,
+      "amusement": 1.16,
+      "shopping": 0.72,
+      "park": 0.72
+    }
+  },
+  "chiba": {
+    "facilities": {
+      "izakaya": [
+        "千葉中央公園"
+      ],
+      "cafe_lunch": [
+        "ペリエ千葉",
+        "そごう千葉店"
+      ],
+      "amusement": [
+        "千葉市科学館",
+        "千葉ポートタワー",
+        "千葉公園"
+      ],
+      "shopping": [
+        "そごう千葉店",
+        "ペリエ千葉"
+      ],
+      "park": [
+        "千葉公園",
+        "千葉中央公園"
+      ]
+    },
+    "tags": [
+      "県都",
+      "商業",
+      "公園"
+    ],
+    "bonusScores": {
+      "izakaya": 0.5,
+      "cafe_lunch": 0.72,
+      "cinema": 0.1,
+      "amusement": 0.94,
+      "shopping": 0.82,
+      "park": 0.72
+    }
+  },
+  "tsudanuma": {
+    "facilities": {
+      "cafe_lunch": [
+        "イオンモール津田沼",
+        "モリシア津田沼"
+      ],
+      "amusement": [
+        "千葉工業大学",
+        "津田沼公園"
+      ],
+      "shopping": [
+        "イオンモール津田沼",
+        "モリシア津田沼"
+      ],
+      "park": [
+        "津田沼公園"
+      ]
+    },
+    "tags": [
+      "学生街",
+      "商業"
+    ],
+    "bonusScores": {
+      "izakaya": 0.12,
+      "cafe_lunch": 0.78,
+      "karaoke": 0.12,
+      "cinema": 0.1,
+      "amusement": 0.72,
+      "shopping": 0.82,
+      "park": 0.5
+    }
+  },
+  "funabashi": {
+    "facilities": {
+      "cafe_lunch": [
+        "東武百貨店船橋店",
+        "船橋FACE"
+      ],
+      "amusement": [
+        "船橋大神宮",
+        "船橋市場"
+      ],
+      "shopping": [
+        "東武百貨店船橋店",
+        "船橋FACE",
+        "ららぽーとTOKYO-BAY"
+      ],
+      "park": [
+        "船橋大神宮",
+        "海老川親水公園"
+      ]
+    },
+    "tags": [
+      "商業",
+      "下町",
+      "市場"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.72,
+      "cinema": 0.1,
+      "amusement": 0.72,
+      "shopping": 1.04,
+      "park": 0.72
+    }
+  },
+  "nishifunabashi": {
+    "facilities": {
+      "amusement": [
+        "中山競馬場"
+      ],
+      "park": [
+        "中山競馬場",
+        "葛飾八幡宮"
+      ]
+    },
+    "tags": [
+      "乗換",
+      "競馬"
+    ],
+    "bonusScores": {
+      "amusement": 0.5,
+      "park": 0.72
+    }
+  },
+  "ichikawa": {
+    "facilities": {
+      "amusement": [
+        "市川市文化会館",
+        "里見公園"
+      ],
+      "park": [
+        "里見公園",
+        "市川市文化会館"
+      ]
+    },
+    "tags": [
+      "住宅街",
+      "文化"
+    ],
+    "bonusScores": {
+      "amusement": 0.72,
+      "park": 0.72
+    }
+  },
+  "motoyawata": {
+    "facilities": {
+      "amusement": [
+        "葛飾八幡宮",
+        "市川市文化会館"
+      ],
+      "shopping": [
+        "ニッケコルトンプラザ"
+      ],
+      "park": [
+        "葛飾八幡宮",
+        "八幡公園"
+      ]
+    },
+    "tags": [
+      "乗換",
+      "神社",
+      "商業"
+    ],
+    "bonusScores": {
+      "cinema": 0.1,
+      "amusement": 0.72,
+      "shopping": 0.6,
+      "park": 0.72
+    }
+  },
+  "matsudo": {
+    "facilities": {
+      "cafe_lunch": [
+        "プラーレ松戸"
+      ],
+      "amusement": [
+        "戸定邸",
+        "松戸中央公園"
+      ],
+      "shopping": [
+        "プラーレ松戸"
+      ],
+      "park": [
+        "松戸中央公園",
+        "戸定が丘歴史公園"
+      ]
+    },
+    "tags": [
+      "住宅街",
+      "歴史"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.5,
+      "amusement": 0.72,
+      "shopping": 0.5,
+      "park": 0.72
+    }
+  },
+  "kashiwa": {
+    "facilities": {
+      "cafe_lunch": [
+        "柏高島屋ステーションモール",
+        "柏マルイ"
+      ],
+      "amusement": [
+        "柏神社"
+      ],
+      "shopping": [
+        "柏高島屋ステーションモール",
+        "柏マルイ"
+      ],
+      "park": [
+        "柏神社",
+        "柏の葉公園"
+      ]
+    },
+    "tags": [
+      "商業",
+      "住宅街"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.72,
+      "cinema": 0.1,
+      "amusement": 0.5,
+      "shopping": 0.82,
+      "park": 0.72
+    }
+  },
+  "nagareyama_otakanomori": {
+    "facilities": {
+      "izakaya": [
+        "流山おおたかの森S・C"
+      ],
+      "cafe_lunch": [
+        "流山おおたかの森S・C",
+        "こかげテラス"
+      ],
+      "amusement": [
+        "流山おおたかの森S・C",
+        "森のまちおおたかの森"
+      ],
+      "shopping": [
+        "流山おおたかの森S・C",
+        "こかげテラス"
+      ],
+      "park": [
+        "森のまちおおたかの森",
+        "流山セントラルパーク"
+      ]
+    },
+    "tags": [
+      "新興",
+      "商業",
+      "TX"
+    ],
+    "bonusScores": {
+      "izakaya": 0.5,
+      "cafe_lunch": 0.72,
+      "cinema": 0.1,
+      "amusement": 0.72,
+      "shopping": 0.82,
+      "park": 0.72
+    }
+  },
+  "keiseitakasago": {
+    "facilities": {
+      "amusement": [
+        "柴又帝釈天",
+        "矢切の渡し"
+      ],
+      "park": [
+        "柴又帝釈天",
+        "矢切の渡し"
+      ]
+    },
+    "tags": [
+      "乗換",
+      "下町",
+      "寺"
+    ],
+    "bonusScores": {
+      "amusement": 0.72,
+      "park": 0.72
+    }
+  },
+  "aoto": {
+    "facilities": {
+      "amusement": [
+        "アリオ亀有",
+        "荒川河川敷"
+      ],
+      "shopping": [
+        "アリオ亀有"
+      ],
+      "park": [
+        "荒川河川敷",
+        "青砥中央公園"
+      ]
+    },
+    "tags": [
+      "下町",
+      "住宅街"
+    ],
+    "bonusScores": {
+      "amusement": 0.72,
+      "shopping": 0.5,
+      "park": 0.72
+    }
+  },
+  "shinkamagaya": {
+    "facilities": {
+      "cafe_lunch": [
+        "アクロスモール新鎌ヶ谷"
+      ],
+      "amusement": [
+        "アクロスモール新鎌ヶ谷"
+      ],
+      "shopping": [
+        "アクロスモール新鎌ヶ谷"
+      ],
+      "park": [
+        "鎌ヶ谷市制記念公園"
+      ]
+    },
+    "tags": [
+      "乗換",
+      "商業"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.5,
+      "cinema": 0.1,
+      "amusement": 0.5,
+      "shopping": 0.6,
+      "park": 0.5
+    }
+  },
+  "chiba_newtown_central": {
+    "facilities": {
+      "cafe_lunch": [
+        "イオンモール千葉ニュータウン"
+      ],
+      "amusement": [
+        "イオンモール千葉ニュータウン"
+      ],
+      "shopping": [
+        "イオンモール千葉ニュータウン"
+      ],
+      "park": [
+        "千葉ニュータウン中央公園"
+      ]
+    },
+    "tags": [
+      "ニュータウン",
+      "商業"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.5,
+      "cinema": 0.1,
+      "amusement": 0.5,
+      "shopping": 0.6,
+      "park": 0.5
+    }
+  },
+  "kaihinmakuhari": {
+    "facilities": {
+      "cafe_lunch": [
+        "イオンモール幕張新都心",
+        "三井アウトレットパーク幕張"
+      ],
+      "cinema": [
+        "イオンシネマ幕張新都心"
+      ],
+      "amusement": [
+        "幕張メッセ",
+        "イオンモール幕張新都心",
+        "三井アウトレットパーク幕張"
+      ],
+      "shopping": [
+        "イオンモール幕張新都心",
+        "三井アウトレットパーク幕張"
+      ],
+      "park": [
+        "海浜幕張公園",
+        "幕張ベイタウン"
+      ]
+    },
+    "tags": [
+      "幕張メッセ",
+      "湾岸",
+      "商業"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.72,
+      "cinema": 0.6,
+      "amusement": 0.94,
+      "shopping": 0.82,
+      "park": 0.72
+    }
+  },
+  "maihama": {
+    "facilities": {
+      "izakaya": [
+        "イクスピアリ"
+      ],
+      "cafe_lunch": [
+        "イクスピアリ",
+        "東京ディズニーリゾート"
+      ],
+      "cinema": [
+        "シネマイクスピアリ"
+      ],
+      "amusement": [
+        "東京ディズニーランド",
+        "東京ディズニーシー",
+        "イクスピアリ",
+        "ボン・ヴォヤージュ"
+      ],
+      "shopping": [
+        "イクスピアリ",
+        "ボン・ヴォヤージュ"
+      ],
+      "park": [
+        "東京ディズニーリゾート",
+        "舞浜公園"
+      ]
+    },
+    "tags": [
+      "ディズニー",
+      "観光",
+      "リゾート"
+    ],
+    "bonusScores": {
+      "izakaya": 0.5,
+      "cafe_lunch": 0.8,
+      "cinema": 0.5,
+      "amusement": 1.16,
+      "shopping": 0.72,
+      "park": 0.8
+    }
+  },
+  "omiya": {
+    "facilities": {
+      "izakaya": [
+        "大宮南銀座"
+      ],
+      "cafe_lunch": [
+        "ルミネ大宮",
+        "そごう大宮店",
+        "大宮アルシェ"
+      ],
+      "amusement": [
+        "大宮ソニックシティ",
+        "氷川神社",
+        "大宮公園"
+      ],
+      "shopping": [
+        "ルミネ大宮",
+        "そごう大宮店",
+        "大宮アルシェ"
+      ],
+      "park": [
+        "大宮公園",
+        "氷川神社"
+      ]
+    },
+    "tags": [
+      "ターミナル",
+      "商業",
+      "新幹線"
+    ],
+    "bonusScores": {
+      "izakaya": 0.5,
+      "cafe_lunch": 0.94,
+      "cinema": 0.1,
+      "amusement": 0.94,
+      "shopping": 1.04,
+      "park": 0.72
+    }
+  },
+  "urawa": {
+    "facilities": {
+      "cafe_lunch": [
+        "浦和パルコ",
+        "伊勢丹浦和店",
+        "浦和コルソ"
+      ],
+      "amusement": [
+        "調神社",
+        "別所沼公園"
+      ],
+      "shopping": [
+        "浦和パルコ",
+        "伊勢丹浦和店",
+        "浦和コルソ"
+      ],
+      "park": [
+        "別所沼公園",
+        "調神社"
+      ]
+    },
+    "tags": [
+      "県庁",
+      "住宅街",
+      "商業"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.94,
+      "cinema": 0.1,
+      "amusement": 0.72,
+      "shopping": 1.04,
+      "park": 0.72
+    }
+  },
+  "minamiurawa": {
+    "facilities": {
+      "amusement": [
+        "南浦和中央公園"
+      ],
+      "park": [
+        "南浦和中央公園"
+      ]
+    },
+    "tags": [
+      "乗換",
+      "住宅街"
+    ],
+    "bonusScores": {
+      "amusement": 0.5,
+      "park": 0.5
+    }
+  },
+  "musashiurawa": {
+    "facilities": {
+      "cafe_lunch": [
+        "ラムザタワー"
+      ],
+      "amusement": [
+        "別所沼公園",
+        "さいたま市文化センター"
+      ],
+      "shopping": [
+        "ラムザタワー"
+      ],
+      "park": [
+        "別所沼公園",
+        "武蔵浦和公園"
+      ]
+    },
+    "tags": [
+      "再開発",
+      "乗換"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.5,
+      "amusement": 0.72,
+      "shopping": 0.5,
+      "park": 0.72
+    }
+  },
+  "kawaguchi": {
+    "facilities": {
+      "cafe_lunch": [
+        "キュポ・ラ"
+      ],
+      "amusement": [
+        "アリオ川口",
+        "川口神社"
+      ],
+      "shopping": [
+        "アリオ川口",
+        "キュポ・ラ"
+      ],
+      "park": [
+        "荒川河川敷",
+        "川口神社"
+      ]
+    },
+    "tags": [
+      "住宅街",
+      "商業"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.5,
+      "cinema": 0.1,
+      "amusement": 0.72,
+      "shopping": 0.82,
+      "park": 0.72
+    }
+  },
+  "minamikoshigaya": {
+    "facilities": {
+      "park": [
+        "しらこばと公園",
+        "元荒川"
+      ]
+    },
+    "tags": [
+      "乗換",
+      "商業"
+    ],
+    "bonusScores": {
+      "cinema": 0.1,
+      "shopping": 0.1,
+      "park": 0.72
+    }
+  },
+  "koshigaya": {
+    "facilities": {
+      "amusement": [
+        "越谷中央公園",
+        "元荒川"
+      ],
+      "park": [
+        "越谷中央公園",
+        "元荒川"
+      ]
+    },
+    "tags": [
+      "住宅街",
+      "再開発"
+    ],
+    "bonusScores": {
+      "amusement": 0.72,
+      "park": 0.72
+    }
+  },
+  "kasukabe": {
+    "facilities": {
+      "cafe_lunch": [
+        "ララガーデン春日部"
+      ],
+      "amusement": [
+        "牛島の藤"
+      ],
+      "shopping": [
+        "ララガーデン春日部"
+      ],
+      "park": [
+        "牛島の藤",
+        "春日部公園"
+      ]
+    },
+    "tags": [
+      "住宅街",
+      "藤"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.5,
+      "amusement": 0.5,
+      "shopping": 0.5,
+      "park": 0.72
+    }
+  },
+  "soka": {
+    "facilities": {
+      "amusement": [
+        "草加松原",
+        "綾瀬川"
+      ],
+      "park": [
+        "草加松原",
+        "綾瀬川"
+      ]
+    },
+    "tags": [
+      "住宅街",
+      "松原"
+    ],
+    "bonusScores": {
+      "amusement": 0.72,
+      "park": 0.72
+    }
+  },
+  "kawagoe": {
+    "facilities": {
+      "izakaya": [
+        "川越一番街",
+        "菓子屋横丁"
+      ],
+      "cafe_lunch": [
+        "川越一番街",
+        "クレアモール",
+        "丸広百貨店川越店"
+      ],
+      "amusement": [
+        "時の鐘",
+        "蔵造りの町並み",
+        "喜多院",
+        "川越氷川神社"
+      ],
+      "shopping": [
+        "川越一番街",
+        "クレアモール",
+        "丸広百貨店川越店"
+      ],
+      "park": [
+        "喜多院",
+        "川越氷川神社",
+        "川越公園"
+      ]
+    },
+    "tags": [
+      "観光",
+      "蔵造り",
+      "寺"
+    ],
+    "bonusScores": {
+      "izakaya": 0.72,
+      "cafe_lunch": 1.02,
+      "amusement": 1.16,
+      "shopping": 0.94,
+      "park": 1.02
+    }
+  },
+  "tokorozawa": {
+    "facilities": {
+      "cafe_lunch": [
+        "グランエミオ所沢"
+      ],
+      "amusement": [
+        "ところざわサクラタウン",
+        "西武園ゆうえんち",
+        "航空記念公園"
+      ],
+      "shopping": [
+        "グランエミオ所沢"
+      ],
+      "park": [
+        "航空記念公園",
+        "ところざわサクラタウン"
+      ]
+    },
+    "tags": [
+      "西武",
+      "商業",
+      "公園"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.5,
+      "cinema": 0.1,
+      "amusement": 0.94,
+      "shopping": 0.6,
+      "park": 0.72
+    }
+  },
+  "wakoshi": {
+    "facilities": {
+      "amusement": [
+        "理化学研究所",
+        "サンアゼリア"
+      ],
+      "park": [
+        "和光市中央公園",
+        "サンアゼリア"
+      ]
+    },
+    "tags": [
+      "乗換",
+      "住宅街"
+    ],
+    "bonusScores": {
+      "amusement": 0.72,
+      "park": 0.72
+    }
+  },
+  "asakadai": {
+    "facilities": {
+      "amusement": [
+        "黒目川",
+        "朝霞市中央公民館"
+      ],
+      "park": [
+        "黒目川",
+        "朝霞中央公園"
+      ]
+    },
+    "tags": [
+      "乗換",
+      "住宅街"
+    ],
+    "bonusScores": {
+      "amusement": 0.72,
+      "park": 0.72
+    }
+  },
+  "shiki": {
+    "facilities": {
+      "amusement": [
+        "柳瀬川",
+        "いろは親水公園"
+      ],
+      "park": [
+        "柳瀬川",
+        "いろは親水公園"
+      ]
+    },
+    "tags": [
+      "住宅街",
+      "川"
+    ],
+    "bonusScores": {
+      "amusement": 0.72,
+      "park": 0.72
+    }
+  },
+  "kitakoshigaya": {
+    "facilities": {
+      "amusement": [
+        "元荒川",
+        "北越谷公園"
+      ],
+      "park": [
+        "元荒川",
+        "北越谷公園"
+      ]
+    },
+    "tags": [
+      "住宅街"
+    ],
+    "bonusScores": {
+      "amusement": 0.72,
+      "park": 0.72
+    }
+  },
+  "yokohama": {
+    "facilities": {
+      "izakaya": [
+        "野毛",
+        "横浜ランドマークタワー"
+      ],
+      "cafe_lunch": [
+        "横浜ジョイナス",
+        "そごう横浜店",
+        "横浜高島屋",
+        "ルミネ横浜"
+      ],
+      "cinema": [
+        "横浜ブルク13"
+      ],
+      "amusement": [
+        "横浜ランドマークタワー",
+        "帆船日本丸",
+        "横浜赤レンガ倉庫",
+        "カップヌードルミュージアム",
+        "横浜美術館",
+        "ぴあアリーナMM"
+      ],
+      "shopping": [
+        "横浜ジョイナス",
+        "そごう横浜店",
+        "横浜高島屋",
+        "ルミネ横浜",
+        "横浜ベイクォーター"
+      ],
+      "park": [
+        "山下公園",
+        "横浜公園",
+        "港の見える丘公園"
+      ]
+    },
+    "tags": [
+      "港町",
+      "観光",
+      "ターミナル"
+    ],
+    "bonusScores": {
+      "izakaya": 0.72,
+      "cafe_lunch": 1.24,
+      "cinema": 0.5,
+      "amusement": 1.6,
+      "shopping": 1.38,
+      "park": 1.02
+    }
+  },
+  "kawasaki": {
+    "facilities": {
+      "cafe_lunch": [
+        "ラゾーナ川崎プラザ",
+        "アトレ川崎"
+      ],
+      "cinema": [
+        "TOHOシネマズ川崎"
+      ],
+      "amusement": [
+        "ラゾーナ川崎プラザ",
+        "川崎大師",
+        "東海道かわさき宿交流館"
+      ],
+      "shopping": [
+        "ラゾーナ川崎プラザ",
+        "川崎ルフロン",
+        "アトレ川崎"
+      ],
+      "park": [
+        "多摩川河川敷",
+        "川崎大師"
+      ]
+    },
+    "tags": [
+      "工業都市",
+      "商業",
+      "大師"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.72,
+      "cinema": 0.6,
+      "amusement": 0.94,
+      "shopping": 1.04,
+      "park": 0.72
+    }
+  },
+  "musashikosugi": {
+    "facilities": {
+      "cafe_lunch": [
+        "グランツリー武蔵小杉",
+        "武蔵小杉東急スクエア"
+      ],
+      "amusement": [
+        "グランツリー武蔵小杉",
+        "等々力緑地"
+      ],
+      "shopping": [
+        "グランツリー武蔵小杉",
+        "武蔵小杉東急スクエア",
+        "ららテラス武蔵小杉"
+      ],
+      "park": [
+        "等々力緑地",
+        "多摩川河川敷"
+      ]
+    },
+    "tags": [
+      "再開発",
+      "ターミナル"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.72,
+      "amusement": 0.72,
+      "shopping": 0.94,
+      "park": 0.72
+    }
+  },
+  "hiyoshi": {
+    "facilities": {
+      "cafe_lunch": [
+        "日吉東急アベニュー"
+      ],
+      "amusement": [
+        "慶應義塾大学",
+        "日吉公園"
+      ],
+      "shopping": [
+        "日吉東急アベニュー"
+      ],
+      "park": [
+        "日吉公園",
+        "矢上川"
+      ]
+    },
+    "tags": [
+      "学生街",
+      "大学"
+    ],
+    "bonusScores": {
+      "izakaya": 0.12,
+      "cafe_lunch": 0.56,
+      "karaoke": 0.12,
+      "amusement": 0.72,
+      "shopping": 0.5,
+      "park": 0.72
+    }
+  },
+  "kikuna": {
+    "facilities": {
+      "amusement": [
+        "菊名公園"
+      ],
+      "park": [
+        "菊名公園"
+      ]
+    },
+    "tags": [
+      "乗換",
+      "住宅街"
+    ],
+    "bonusScores": {
+      "amusement": 0.5,
+      "park": 0.5
+    }
+  },
+  "shinyokohama": {
+    "facilities": {
+      "cafe_lunch": [
+        "キュービックプラザ新横浜"
+      ],
+      "amusement": [
+        "横浜アリーナ",
+        "日産スタジアム",
+        "新横浜ラーメン博物館",
+        "新横浜公園"
+      ],
+      "shopping": [
+        "キュービックプラザ新横浜"
+      ],
+      "park": [
+        "新横浜公園",
+        "日産スタジアム"
+      ]
+    },
+    "tags": [
+      "新幹線",
+      "アリーナ",
+      "ラーメン"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.5,
+      "amusement": 1.16,
+      "shopping": 0.5,
+      "park": 0.72
+    }
+  },
+  "mizonokuchi": {
+    "facilities": {
+      "cafe_lunch": [
+        "マルイファミリー溝口",
+        "ノクティプラザ"
+      ],
+      "amusement": [
+        "マルイファミリー溝口",
+        "二ヶ領用水"
+      ],
+      "shopping": [
+        "マルイファミリー溝口",
+        "ノクティプラザ"
+      ],
+      "park": [
+        "二ヶ領用水",
+        "溝口神社"
+      ]
+    },
+    "tags": [
+      "商業",
+      "乗換"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.72,
+      "cinema": 0.1,
+      "amusement": 0.72,
+      "shopping": 0.82,
+      "park": 0.72
+    }
+  },
+  "noborito": {
+    "facilities": {
+      "amusement": [
+        "生田緑地",
+        "藤子・F・不二雄ミュージアム"
+      ],
+      "park": [
+        "生田緑地",
+        "多摩川河川敷"
+      ]
+    },
+    "tags": [
+      "多摩川",
+      "ミュージアム"
+    ],
+    "bonusScores": {
+      "amusement": 0.72,
+      "park": 0.72
+    }
+  },
+  "futakotamagawa": {
+    "facilities": {
+      "cafe_lunch": [
+        "二子玉川ライズ",
+        "玉川高島屋S・C"
+      ],
+      "cinema": [
+        "109シネマズ二子玉川"
+      ],
+      "amusement": [
+        "二子玉川ライズ",
+        "二子玉川公園"
+      ],
+      "shopping": [
+        "二子玉川ライズ",
+        "玉川高島屋S・C"
+      ],
+      "park": [
+        "二子玉川公園",
+        "多摩川河川敷"
+      ]
+    },
+    "tags": [
+      "再開発",
+      "多摩川",
+      "商業"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.72,
+      "cinema": 0.6,
+      "amusement": 0.72,
+      "shopping": 0.82,
+      "park": 0.72
+    }
+  },
+  "jiyugaoka": {
+    "facilities": {
+      "cafe_lunch": [
+        "自由が丘商店街"
+      ],
+      "amusement": [
+        "自由が丘商店街",
+        "熊野神社"
+      ],
+      "shopping": [
+        "自由が丘商店街"
+      ],
+      "park": [
+        "九品仏浄真寺",
+        "自由が丘公園"
+      ]
+    },
+    "tags": [
+      "カフェ",
+      "雑貨",
+      "住宅街"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.5,
+      "amusement": 0.72,
+      "shopping": 0.5,
+      "park": 0.72
+    }
+  },
+  "machida": {
+    "facilities": {
+      "cafe_lunch": [
+        "町田マルイ",
+        "小田急百貨店町田店",
+        "町田東急ツインズ",
+        "ルミネ町田"
+      ],
+      "amusement": [
+        "町田シバヒロ",
+        "芹ヶ谷公園",
+        "町田市立国際版画美術館"
+      ],
+      "shopping": [
+        "町田マルイ",
+        "小田急百貨店町田店",
+        "町田東急ツインズ",
+        "ルミネ町田"
+      ],
+      "park": [
+        "芹ヶ谷公園",
+        "町田シバヒロ"
+      ]
+    },
+    "tags": [
+      "商業",
+      "多摩境",
+      "ターミナル"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 1.16,
+      "cinema": 0.1,
+      "amusement": 0.94,
+      "shopping": 1.26,
+      "park": 0.72
+    }
+  },
+  "sagamiono": {
+    "facilities": {
+      "cafe_lunch": [
+        "相模大野ステーションスクエア",
+        "ボーノ相模大野"
+      ],
+      "amusement": [
+        "相模大野中央公園",
+        "ボーノ相模大野"
+      ],
+      "shopping": [
+        "相模大野ステーションスクエア",
+        "ボーノ相模大野"
+      ],
+      "park": [
+        "相模大野中央公園"
+      ]
+    },
+    "tags": [
+      "相模原",
+      "商業"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.72,
+      "cinema": 0.1,
+      "amusement": 0.72,
+      "shopping": 0.82,
+      "park": 0.5
+    }
+  },
+  "fujisawa": {
+    "facilities": {
+      "cafe_lunch": [
+        "テラスモール湘南"
+      ],
+      "amusement": [
+        "江の島",
+        "遊行寺"
+      ],
+      "shopping": [
+        "テラスモール湘南"
+      ],
+      "park": [
+        "江の島",
+        "片瀬海岸"
+      ]
+    },
+    "tags": [
+      "湘南",
+      "江の島",
+      "商業"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.5,
+      "cinema": 0.1,
+      "amusement": 0.72,
+      "shopping": 0.6,
+      "park": 0.72
+    }
+  },
+  "ofuna": {
+    "facilities": {
+      "cafe_lunch": [
+        "大船ルミネウィング"
+      ],
+      "amusement": [
+        "大船観音寺",
+        "大船フラワーセンター"
+      ],
+      "shopping": [
+        "大船ルミネウィング"
+      ],
+      "park": [
+        "大船フラワーセンター",
+        "柏尾川"
+      ]
+    },
+    "tags": [
+      "鎌倉",
+      "乗換",
+      "観音"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.5,
+      "amusement": 0.72,
+      "shopping": 0.5,
+      "park": 0.72
+    }
+  },
+  "totsuka": {
+    "facilities": {
+      "cafe_lunch": [
+        "トツカーナ"
+      ],
+      "amusement": [
+        "舞岡公園",
+        "柏尾川"
+      ],
+      "shopping": [
+        "トツカーナ"
+      ],
+      "park": [
+        "舞岡公園",
+        "柏尾川"
+      ]
+    },
+    "tags": [
+      "住宅街",
+      "乗換"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.5,
+      "amusement": 0.72,
+      "shopping": 0.5,
+      "park": 0.72
+    }
+  },
+  "ebina": {
+    "facilities": {
+      "cafe_lunch": [
+        "ららぽーと海老名"
+      ],
+      "amusement": [
+        "ららぽーと海老名",
+        "海老名中央公園",
+        "海老名市文化会館"
+      ],
+      "shopping": [
+        "ららぽーと海老名"
+      ],
+      "park": [
+        "海老名中央公園"
+      ]
+    },
+    "tags": [
+      "県央",
+      "商業",
+      "乗換"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.5,
+      "cinema": 0.1,
+      "amusement": 0.94,
+      "shopping": 0.6,
+      "park": 0.5
+    }
+  },
+  "hashimoto": {
+    "facilities": {
+      "amusement": [
+        "橋本公園",
+        "相模川"
+      ],
+      "park": [
+        "橋本公園",
+        "相模川"
+      ]
+    },
+    "tags": [
+      "乗換",
+      "多摩境"
+    ],
+    "bonusScores": {
+      "amusement": 0.72,
+      "park": 0.72
+    }
+  },
+  "shin_yurigaoka": {
+    "facilities": {
+      "cafe_lunch": [
+        "新百合トウェンティワン"
+      ],
+      "cinema": [
+        "イオンシネマ新百合ヶ丘"
+      ],
+      "amusement": [
+        "昭和音楽大学",
+        "新百合ヶ丘公園"
+      ],
+      "shopping": [
+        "新百合トウェンティワン"
+      ],
+      "park": [
+        "新百合ヶ丘公園",
+        "麻生川"
+      ]
+    },
+    "tags": [
+      "音楽",
+      "住宅街",
+      "商業"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.5,
+      "cinema": 0.6,
+      "amusement": 0.72,
+      "shopping": 0.6,
+      "park": 0.72
+    }
+  },
+  "tachikawa": {
+    "facilities": {
+      "cafe_lunch": [
+        "ルミネ立川",
+        "グランデュオ立川",
+        "立川高島屋S.C."
+      ],
+      "cinema": [
+        "立川シネマシティ"
+      ],
+      "amusement": [
+        "昭和記念公園",
+        "ファーレ立川",
+        "立川シネマシティ"
+      ],
+      "shopping": [
+        "ルミネ立川",
+        "グランデュオ立川",
+        "立川高島屋S.C."
+      ],
+      "park": [
+        "昭和記念公園",
+        "立川公園"
+      ]
+    },
+    "tags": [
+      "多摩",
+      "ターミナル",
+      "映画"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.94,
+      "cinema": 0.5,
+      "amusement": 0.94,
+      "shopping": 0.94,
+      "park": 0.72
+    }
+  },
+  "hachioji": {
+    "facilities": {
+      "cafe_lunch": [
+        "セレオ八王子"
+      ],
+      "amusement": [
+        "高尾山",
+        "八王子市夢美術館",
+        "八王子城跡"
+      ],
+      "shopping": [
+        "セレオ八王子"
+      ],
+      "park": [
+        "浅川",
+        "高尾山"
+      ]
+    },
+    "tags": [
+      "多摩",
+      "高尾山",
+      "学園都市"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.5,
+      "amusement": 0.94,
+      "shopping": 0.5,
+      "park": 0.72
+    }
+  },
+  "chofu": {
+    "facilities": {
+      "cafe_lunch": [
+        "トリエ京王調布"
+      ],
+      "cinema": [
+        "イオンシネマ シアタス調布"
+      ],
+      "amusement": [
+        "深大寺",
+        "神代植物公園",
+        "味の素スタジアム",
+        "調布市文化会館たづくり"
+      ],
+      "shopping": [
+        "トリエ京王調布"
+      ],
+      "park": [
+        "神代植物公園",
+        "深大寺"
+      ]
+    },
+    "tags": [
+      "多摩",
+      "深大寺",
+      "映画"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.5,
+      "cinema": 0.5,
+      "amusement": 1.16,
+      "shopping": 0.5,
+      "park": 0.72
+    }
+  },
+  "fuchu": {
+    "facilities": {
+      "cafe_lunch": [
+        "ル・シーニュ"
+      ],
+      "amusement": [
+        "大國魂神社",
+        "東京競馬場",
+        "府中市郷土の森博物館"
+      ],
+      "shopping": [
+        "ル・シーニュ"
+      ],
+      "park": [
+        "大國魂神社",
+        "けやき並木"
+      ]
+    },
+    "tags": [
+      "多摩",
+      "競馬",
+      "神社"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.5,
+      "amusement": 0.94,
+      "shopping": 0.5,
+      "park": 0.72
+    }
+  },
+  "kokubunji": {
+    "facilities": {
+      "amusement": [
+        "殿ヶ谷戸庭園",
+        "国分寺公園",
+        "武蔵国分寺跡"
+      ],
+      "park": [
+        "国分寺公園",
+        "殿ヶ谷戸庭園"
+      ]
+    },
+    "tags": [
+      "多摩",
+      "住宅街",
+      "史跡"
+    ],
+    "bonusScores": {
+      "amusement": 0.94,
+      "park": 0.72
+    }
+  },
+  "seisekisakuragaoka": {
+    "facilities": {
+      "cafe_lunch": [
+        "京王聖蹟桜ヶ丘ショッピングセンター"
+      ],
+      "cinema": [
+        "TOHOシネマズ聖蹟桜ヶ丘"
+      ],
+      "amusement": [
+        "多摩川",
+        "関戸公園"
+      ],
+      "shopping": [
+        "京王聖蹟桜ヶ丘ショッピングセンター"
+      ],
+      "park": [
+        "多摩川",
+        "関戸公園"
+      ]
+    },
+    "tags": [
+      "多摩",
+      "丘陵",
+      "住宅街"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.5,
+      "cinema": 0.5,
+      "amusement": 0.72,
+      "shopping": 0.5,
+      "park": 0.72
+    }
+  },
+  "tama_center": {
+    "facilities": {
+      "cafe_lunch": [
+        "ココリア多摩センター",
+        "クロスガーデン多摩"
+      ],
+      "cinema": [
+        "TOHOシネマズ多摩センター"
+      ],
+      "amusement": [
+        "サンリオピューロランド",
+        "パルテノン多摩",
+        "多摩中央公園"
+      ],
+      "shopping": [
+        "ココリア多摩センター",
+        "クロスガーデン多摩"
+      ],
+      "park": [
+        "多摩中央公園",
+        "パルテノン多摩"
+      ]
+    },
+    "tags": [
+      "多摩ニュータウン",
+      "サンリオ",
+      "商業"
+    ],
+    "bonusScores": {
+      "cafe_lunch": 0.72,
+      "cinema": 0.6,
+      "amusement": 0.94,
+      "shopping": 0.82,
+      "park": 0.72
+    }
+  }
+}

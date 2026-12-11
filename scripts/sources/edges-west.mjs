@@ -1,0 +1,31 @@
+import { ODAKYU } from './through-groups.mjs'
+
+// 小田急・京王・南武・横浜線・多摩モノレール
+export const westEdges = [
+  ['noborito', 'shinjuku', 16, ['小田急線'], ODAKYU],
+  ['shimokitazawa', 'noborito', 18, ['小田急線'], ODAKYU],
+  ['shimokitazawa', 'omotesando', 14, ['小田急線', '東京メトロ千代田線'], ODAKYU],
+  ['shin_yurigaoka', 'noborito', 12, ['小田急線'], ODAKYU],
+  ['machida', 'shin_yurigaoka', 14, ['小田急線'], ODAKYU],
+  ['sagamiono', 'machida', 6, ['小田急線'], ODAKYU],
+  ['ebina', 'sagamiono', 10, ['小田急線'], ODAKYU],
+  ['shinjuku', 'machida', 32, ['小田急線'], ODAKYU],
+  ['fujisawa', 'ebina', 18, ['小田急江ノ島線']],
+  ['machida', 'hashimoto', 10, ['JR横浜線']],
+  ['machida', 'shinyokohama', 25, ['JR横浜線']],
+  ['hashimoto', 'hachioji', 15, ['JR横浜線']],
+  ['tama_center', 'shin_yurigaoka', 20, ['小田急多摩線'], ODAKYU],
+  ['hashimoto', 'tama_center', 8, ['京王相模原線']],
+  ['shimokitazawa', 'shinjuku', 7, ['京王井の頭線']],
+  ['shimokitazawa', 'shibuya', 6, ['京王井の頭線']],
+  ['shimokitazawa', 'kichijoji', 18, ['京王井の頭線']],
+  ['chofu', 'shinjuku', 16, ['京王線']],
+  ['chofu', 'fuchu', 6, ['京王線']],
+  ['chofu', 'seisekisakuragaoka', 12, ['京王線']],
+  ['seisekisakuragaoka', 'tama_center', 14, ['京王線']],
+  ['chofu', 'tama_center', 18, ['京王相模原線']],
+  ['fuchu', 'tachikawa', 18, ['JR南武線']],
+  ['tachikawa', 'tama_center', 22, ['多摩モノレール']],
+  ['shinjuku', 'fuchu', 22, ['京王線']],
+  ['shinjuku', 'chofu', 16, ['京王線']],
+]

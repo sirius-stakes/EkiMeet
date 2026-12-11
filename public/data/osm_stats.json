@@ -1,0 +1,857 @@
+{
+  "shinjuku": {
+    "izakaya": 166,
+    "cafe_lunch": 136,
+    "karaoke": 69,
+    "cinema": 30,
+    "amusement": 57,
+    "shopping": 166,
+    "park": 34
+  },
+  "shibuya": {
+    "izakaya": 121,
+    "cafe_lunch": 162,
+    "karaoke": 52,
+    "cinema": 32,
+    "amusement": 50,
+    "shopping": 147,
+    "park": 37
+  },
+  "ikebukuro": {
+    "izakaya": 125,
+    "cafe_lunch": 142,
+    "karaoke": 58,
+    "cinema": 30,
+    "amusement": 53,
+    "shopping": 133,
+    "park": 38
+  },
+  "ueno": {
+    "izakaya": 126,
+    "cafe_lunch": 100,
+    "karaoke": 49,
+    "cinema": 22,
+    "amusement": 46,
+    "shopping": 114,
+    "park": 33
+  },
+  "akihabara": {
+    "izakaya": 114,
+    "cafe_lunch": 118,
+    "karaoke": 43,
+    "cinema": 21,
+    "amusement": 56,
+    "shopping": 109,
+    "park": 30
+  },
+  "tokyo": {
+    "izakaya": 120,
+    "cafe_lunch": 141,
+    "karaoke": 46,
+    "cinema": 30,
+    "amusement": 48,
+    "shopping": 133,
+    "park": 43
+  },
+  "shinagawa": {
+    "izakaya": 127,
+    "cafe_lunch": 179,
+    "karaoke": 51,
+    "cinema": 22,
+    "amusement": 50,
+    "shopping": 162,
+    "park": 34
+  },
+  "kitasenju": {
+    "izakaya": 130,
+    "cafe_lunch": 116,
+    "karaoke": 50,
+    "cinema": 17,
+    "amusement": 42,
+    "shopping": 122,
+    "park": 31
+  },
+  "kinshicho": {
+    "izakaya": 92,
+    "cafe_lunch": 111,
+    "karaoke": 39,
+    "cinema": 20,
+    "amusement": 36,
+    "shopping": 135,
+    "park": 28
+  },
+  "oshiage": {
+    "izakaya": 85,
+    "cafe_lunch": 79,
+    "karaoke": 33,
+    "cinema": 14,
+    "amusement": 36,
+    "shopping": 83,
+    "park": 27
+  },
+  "otemachi": {
+    "izakaya": 98,
+    "cafe_lunch": 118,
+    "karaoke": 39,
+    "cinema": 16,
+    "amusement": 31,
+    "shopping": 120,
+    "park": 29
+  },
+  "roppongi": {
+    "izakaya": 97,
+    "cafe_lunch": 116,
+    "karaoke": 37,
+    "cinema": 21,
+    "amusement": 45,
+    "shopping": 115,
+    "park": 30
+  },
+  "shimokitazawa": {
+    "izakaya": 72,
+    "cafe_lunch": 75,
+    "karaoke": 26,
+    "cinema": 23,
+    "amusement": 38,
+    "shopping": 93,
+    "park": 29
+  },
+  "kichijoji": {
+    "izakaya": 93,
+    "cafe_lunch": 91,
+    "karaoke": 33,
+    "cinema": 19,
+    "amusement": 33,
+    "shopping": 81,
+    "park": 29
+  },
+  "takadanobaba": {
+    "izakaya": 83,
+    "cafe_lunch": 73,
+    "karaoke": 35,
+    "cinema": 11,
+    "amusement": 28,
+    "shopping": 62,
+    "park": 26
+  },
+  "kanda": {
+    "izakaya": 100,
+    "cafe_lunch": 126,
+    "karaoke": 40,
+    "cinema": 15,
+    "amusement": 26,
+    "shopping": 96,
+    "park": 30
+  },
+  "ochanomizu": {
+    "izakaya": 72,
+    "cafe_lunch": 76,
+    "karaoke": 30,
+    "cinema": 10,
+    "amusement": 18,
+    "shopping": 81,
+    "park": 33
+  },
+  "ebisu": {
+    "izakaya": 64,
+    "cafe_lunch": 106,
+    "karaoke": 25,
+    "cinema": 14,
+    "amusement": 28,
+    "shopping": 80,
+    "park": 26
+  },
+  "nakameguro": {
+    "izakaya": 79,
+    "cafe_lunch": 99,
+    "karaoke": 30,
+    "cinema": 12,
+    "amusement": 21,
+    "shopping": 87,
+    "park": 29
+  },
+  "harajuku": {
+    "izakaya": 75,
+    "cafe_lunch": 87,
+    "karaoke": 33,
+    "cinema": 12,
+    "amusement": 26,
+    "shopping": 83,
+    "park": 25
+  },
+  "omotesando": {
+    "izakaya": 68,
+    "cafe_lunch": 103,
+    "karaoke": 26,
+    "cinema": 11,
+    "amusement": 18,
+    "shopping": 73,
+    "park": 24
+  },
+  "ginza": {
+    "izakaya": 123,
+    "cafe_lunch": 153,
+    "karaoke": 51,
+    "cinema": 25,
+    "amusement": 44,
+    "shopping": 118,
+    "park": 32
+  },
+  "yurakucho": {
+    "izakaya": 112,
+    "cafe_lunch": 116,
+    "karaoke": 45,
+    "cinema": 23,
+    "amusement": 43,
+    "shopping": 110,
+    "park": 30
+  },
+  "shimbashi": {
+    "izakaya": 98,
+    "cafe_lunch": 113,
+    "karaoke": 35,
+    "cinema": 12,
+    "amusement": 35,
+    "shopping": 122,
+    "park": 30
+  },
+  "hamamatsucho": {
+    "izakaya": 64,
+    "cafe_lunch": 105,
+    "karaoke": 25,
+    "cinema": 12,
+    "amusement": 33,
+    "shopping": 90,
+    "park": 32
+  },
+  "tamachi": {
+    "izakaya": 59,
+    "cafe_lunch": 69,
+    "karaoke": 25,
+    "cinema": 9,
+    "amusement": 28,
+    "shopping": 79,
+    "park": 29
+  },
+  "meguro": {
+    "izakaya": 72,
+    "cafe_lunch": 90,
+    "karaoke": 28,
+    "cinema": 11,
+    "amusement": 34,
+    "shopping": 71,
+    "park": 29
+  },
+  "gotanda": {
+    "izakaya": 59,
+    "cafe_lunch": 78,
+    "karaoke": 25,
+    "cinema": 12,
+    "amusement": 23,
+    "shopping": 75,
+    "park": 24
+  },
+  "osaki": {
+    "izakaya": 73,
+    "cafe_lunch": 92,
+    "karaoke": 26,
+    "cinema": 9,
+    "amusement": 20,
+    "shopping": 92,
+    "park": 29
+  },
+  "nakano": {
+    "izakaya": 76,
+    "cafe_lunch": 87,
+    "karaoke": 30,
+    "cinema": 9,
+    "amusement": 28,
+    "shopping": 84,
+    "park": 26
+  },
+  "koenji": {
+    "izakaya": 77,
+    "cafe_lunch": 79,
+    "karaoke": 30,
+    "cinema": 10,
+    "amusement": 31,
+    "shopping": 75,
+    "park": 28
+  },
+  "ogikubo": {
+    "izakaya": 90,
+    "cafe_lunch": 78,
+    "karaoke": 24,
+    "cinema": 12,
+    "amusement": 25,
+    "shopping": 59,
+    "park": 26
+  },
+  "akabane": {
+    "izakaya": 74,
+    "cafe_lunch": 106,
+    "karaoke": 29,
+    "cinema": 9,
+    "amusement": 22,
+    "shopping": 76,
+    "park": 23
+  },
+  "nippori": {
+    "izakaya": 87,
+    "cafe_lunch": 69,
+    "karaoke": 37,
+    "cinema": 10,
+    "amusement": 25,
+    "shopping": 80,
+    "park": 26
+  },
+  "sugamo": {
+    "izakaya": 83,
+    "cafe_lunch": 100,
+    "karaoke": 33,
+    "cinema": 12,
+    "amusement": 20,
+    "shopping": 71,
+    "park": 29
+  },
+  "iidabashi": {
+    "izakaya": 72,
+    "cafe_lunch": 84,
+    "karaoke": 26,
+    "cinema": 10,
+    "amusement": 20,
+    "shopping": 88,
+    "park": 33
+  },
+  "ichigaya": {
+    "izakaya": 69,
+    "cafe_lunch": 83,
+    "karaoke": 29,
+    "cinema": 9,
+    "amusement": 30,
+    "shopping": 62,
+    "park": 28
+  },
+  "yotsuya": {
+    "izakaya": 85,
+    "cafe_lunch": 65,
+    "karaoke": 36,
+    "cinema": 12,
+    "amusement": 18,
+    "shopping": 84,
+    "park": 33
+  },
+  "asakusa": {
+    "izakaya": 92,
+    "cafe_lunch": 103,
+    "karaoke": 37,
+    "cinema": 12,
+    "amusement": 43,
+    "shopping": 80,
+    "park": 25
+  },
+  "toyosu": {
+    "izakaya": 60,
+    "cafe_lunch": 86,
+    "karaoke": 25,
+    "cinema": 16,
+    "amusement": 40,
+    "shopping": 80,
+    "park": 28
+  },
+  "chiba": {
+    "izakaya": 74,
+    "cafe_lunch": 108,
+    "karaoke": 29,
+    "cinema": 13,
+    "amusement": 41,
+    "shopping": 82,
+    "park": 30
+  },
+  "tsudanuma": {
+    "izakaya": 60,
+    "cafe_lunch": 86,
+    "karaoke": 25,
+    "cinema": 10,
+    "amusement": 28,
+    "shopping": 62,
+    "park": 20
+  },
+  "funabashi": {
+    "izakaya": 82,
+    "cafe_lunch": 113,
+    "karaoke": 34,
+    "cinema": 15,
+    "amusement": 34,
+    "shopping": 102,
+    "park": 28
+  },
+  "nishifunabashi": {
+    "izakaya": 67,
+    "cafe_lunch": 62,
+    "karaoke": 29,
+    "cinema": 9,
+    "amusement": 24,
+    "shopping": 60,
+    "park": 25
+  },
+  "ichikawa": {
+    "izakaya": 46,
+    "cafe_lunch": 67,
+    "karaoke": 19,
+    "cinema": 9,
+    "amusement": 28,
+    "shopping": 57,
+    "park": 22
+  },
+  "motoyawata": {
+    "izakaya": 55,
+    "cafe_lunch": 71,
+    "karaoke": 24,
+    "cinema": 7,
+    "amusement": 29,
+    "shopping": 50,
+    "park": 25
+  },
+  "matsudo": {
+    "izakaya": 64,
+    "cafe_lunch": 65,
+    "karaoke": 27,
+    "cinema": 8,
+    "amusement": 29,
+    "shopping": 71,
+    "park": 23
+  },
+  "kashiwa": {
+    "izakaya": 63,
+    "cafe_lunch": 69,
+    "karaoke": 27,
+    "cinema": 7,
+    "amusement": 23,
+    "shopping": 66,
+    "park": 23
+  },
+  "nagareyama_otakanomori": {
+    "izakaya": 51,
+    "cafe_lunch": 56,
+    "karaoke": 20,
+    "cinema": 7,
+    "amusement": 23,
+    "shopping": 49,
+    "park": 19
+  },
+  "keiseitakasago": {
+    "izakaya": 43,
+    "cafe_lunch": 40,
+    "karaoke": 19,
+    "cinema": 5,
+    "amusement": 23,
+    "shopping": 38,
+    "park": 18
+  },
+  "aoto": {
+    "izakaya": 34,
+    "cafe_lunch": 47,
+    "karaoke": 14,
+    "cinema": 6,
+    "amusement": 20,
+    "shopping": 48,
+    "park": 19
+  },
+  "shinkamagaya": {
+    "izakaya": 40,
+    "cafe_lunch": 41,
+    "karaoke": 17,
+    "cinema": 6,
+    "amusement": 17,
+    "shopping": 47,
+    "park": 12
+  },
+  "chiba_newtown_central": {
+    "izakaya": 36,
+    "cafe_lunch": 48,
+    "karaoke": 15,
+    "cinema": 6,
+    "amusement": 17,
+    "shopping": 49,
+    "park": 14
+  },
+  "kaihinmakuhari": {
+    "izakaya": 57,
+    "cafe_lunch": 77,
+    "karaoke": 24,
+    "cinema": 14,
+    "amusement": 30,
+    "shopping": 76,
+    "park": 22
+  },
+  "maihama": {
+    "izakaya": 62,
+    "cafe_lunch": 64,
+    "karaoke": 24,
+    "cinema": 14,
+    "amusement": 38,
+    "shopping": 72,
+    "park": 23
+  },
+  "omiya": {
+    "izakaya": 97,
+    "cafe_lunch": 97,
+    "karaoke": 39,
+    "cinema": 12,
+    "amusement": 44,
+    "shopping": 89,
+    "park": 30
+  },
+  "urawa": {
+    "izakaya": 63,
+    "cafe_lunch": 83,
+    "karaoke": 27,
+    "cinema": 9,
+    "amusement": 27,
+    "shopping": 72,
+    "park": 23
+  },
+  "minamiurawa": {
+    "izakaya": 46,
+    "cafe_lunch": 63,
+    "karaoke": 20,
+    "cinema": 10,
+    "amusement": 23,
+    "shopping": 52,
+    "park": 15
+  },
+  "musashiurawa": {
+    "izakaya": 44,
+    "cafe_lunch": 55,
+    "karaoke": 19,
+    "cinema": 5,
+    "amusement": 23,
+    "shopping": 35,
+    "park": 20
+  },
+  "kawaguchi": {
+    "izakaya": 68,
+    "cafe_lunch": 75,
+    "karaoke": 29,
+    "cinema": 9,
+    "amusement": 24,
+    "shopping": 73,
+    "park": 23
+  },
+  "minamikoshigaya": {
+    "izakaya": 47,
+    "cafe_lunch": 47,
+    "karaoke": 14,
+    "cinema": 6,
+    "amusement": 11,
+    "shopping": 46,
+    "park": 19
+  },
+  "koshigaya": {
+    "izakaya": 35,
+    "cafe_lunch": 44,
+    "karaoke": 15,
+    "cinema": 6,
+    "amusement": 20,
+    "shopping": 43,
+    "park": 20
+  },
+  "kasukabe": {
+    "izakaya": 48,
+    "cafe_lunch": 43,
+    "karaoke": 20,
+    "cinema": 6,
+    "amusement": 18,
+    "shopping": 47,
+    "park": 18
+  },
+  "soka": {
+    "izakaya": 39,
+    "cafe_lunch": 38,
+    "karaoke": 16,
+    "cinema": 6,
+    "amusement": 22,
+    "shopping": 40,
+    "park": 19
+  },
+  "kawagoe": {
+    "izakaya": 52,
+    "cafe_lunch": 52,
+    "karaoke": 18,
+    "cinema": 5,
+    "amusement": 31,
+    "shopping": 55,
+    "park": 23
+  },
+  "tokorozawa": {
+    "izakaya": 63,
+    "cafe_lunch": 77,
+    "karaoke": 26,
+    "cinema": 10,
+    "amusement": 36,
+    "shopping": 57,
+    "park": 25
+  },
+  "wakoshi": {
+    "izakaya": 40,
+    "cafe_lunch": 46,
+    "karaoke": 17,
+    "cinema": 7,
+    "amusement": 20,
+    "shopping": 34,
+    "park": 18
+  },
+  "asakadai": {
+    "izakaya": 35,
+    "cafe_lunch": 37,
+    "karaoke": 15,
+    "cinema": 7,
+    "amusement": 22,
+    "shopping": 44,
+    "park": 19
+  },
+  "shiki": {
+    "izakaya": 44,
+    "cafe_lunch": 50,
+    "karaoke": 19,
+    "cinema": 5,
+    "amusement": 22,
+    "shopping": 32,
+    "park": 20
+  },
+  "kitakoshigaya": {
+    "izakaya": 40,
+    "cafe_lunch": 43,
+    "karaoke": 17,
+    "cinema": 5,
+    "amusement": 20,
+    "shopping": 43,
+    "park": 19
+  },
+  "yokohama": {
+    "izakaya": 129,
+    "cafe_lunch": 131,
+    "karaoke": 50,
+    "cinema": 23,
+    "amusement": 67,
+    "shopping": 128,
+    "park": 35
+  },
+  "kawasaki": {
+    "izakaya": 85,
+    "cafe_lunch": 99,
+    "karaoke": 36,
+    "cinema": 18,
+    "amusement": 43,
+    "shopping": 94,
+    "park": 27
+  },
+  "musashikosugi": {
+    "izakaya": 46,
+    "cafe_lunch": 69,
+    "karaoke": 19,
+    "cinema": 8,
+    "amusement": 28,
+    "shopping": 75,
+    "park": 22
+  },
+  "hiyoshi": {
+    "izakaya": 32,
+    "cafe_lunch": 51,
+    "karaoke": 14,
+    "cinema": 6,
+    "amusement": 24,
+    "shopping": 38,
+    "park": 20
+  },
+  "kikuna": {
+    "izakaya": 42,
+    "cafe_lunch": 52,
+    "karaoke": 18,
+    "cinema": 7,
+    "amusement": 17,
+    "shopping": 38,
+    "park": 15
+  },
+  "shinyokohama": {
+    "izakaya": 57,
+    "cafe_lunch": 57,
+    "karaoke": 24,
+    "cinema": 9,
+    "amusement": 38,
+    "shopping": 57,
+    "park": 22
+  },
+  "mizonokuchi": {
+    "izakaya": 52,
+    "cafe_lunch": 86,
+    "karaoke": 23,
+    "cinema": 8,
+    "amusement": 26,
+    "shopping": 60,
+    "park": 21
+  },
+  "noborito": {
+    "izakaya": 36,
+    "cafe_lunch": 47,
+    "karaoke": 15,
+    "cinema": 6,
+    "amusement": 20,
+    "shopping": 34,
+    "park": 19
+  },
+  "futakotamagawa": {
+    "izakaya": 54,
+    "cafe_lunch": 66,
+    "karaoke": 23,
+    "cinema": 15,
+    "amusement": 28,
+    "shopping": 54,
+    "park": 25
+  },
+  "jiyugaoka": {
+    "izakaya": 44,
+    "cafe_lunch": 48,
+    "karaoke": 19,
+    "cinema": 6,
+    "amusement": 21,
+    "shopping": 42,
+    "park": 20
+  },
+  "machida": {
+    "izakaya": 46,
+    "cafe_lunch": 86,
+    "karaoke": 20,
+    "cinema": 8,
+    "amusement": 30,
+    "shopping": 76,
+    "park": 24
+  },
+  "sagamiono": {
+    "izakaya": 66,
+    "cafe_lunch": 62,
+    "karaoke": 28,
+    "cinema": 7,
+    "amusement": 27,
+    "shopping": 66,
+    "park": 18
+  },
+  "fujisawa": {
+    "izakaya": 52,
+    "cafe_lunch": 62,
+    "karaoke": 23,
+    "cinema": 10,
+    "amusement": 28,
+    "shopping": 53,
+    "park": 21
+  },
+  "ofuna": {
+    "izakaya": 62,
+    "cafe_lunch": 73,
+    "karaoke": 26,
+    "cinema": 10,
+    "amusement": 26,
+    "shopping": 57,
+    "park": 24
+  },
+  "totsuka": {
+    "izakaya": 62,
+    "cafe_lunch": 63,
+    "karaoke": 26,
+    "cinema": 7,
+    "amusement": 31,
+    "shopping": 69,
+    "park": 21
+  },
+  "ebina": {
+    "izakaya": 38,
+    "cafe_lunch": 49,
+    "karaoke": 16,
+    "cinema": 6,
+    "amusement": 27,
+    "shopping": 48,
+    "park": 14
+  },
+  "hashimoto": {
+    "izakaya": 44,
+    "cafe_lunch": 39,
+    "karaoke": 18,
+    "cinema": 6,
+    "amusement": 20,
+    "shopping": 43,
+    "park": 20
+  },
+  "shin_yurigaoka": {
+    "izakaya": 41,
+    "cafe_lunch": 42,
+    "karaoke": 17,
+    "cinema": 11,
+    "amusement": 21,
+    "shopping": 49,
+    "park": 18
+  },
+  "tachikawa": {
+    "izakaya": 43,
+    "cafe_lunch": 74,
+    "karaoke": 19,
+    "cinema": 11,
+    "amusement": 31,
+    "shopping": 52,
+    "park": 20
+  },
+  "hachioji": {
+    "izakaya": 55,
+    "cafe_lunch": 66,
+    "karaoke": 23,
+    "cinema": 6,
+    "amusement": 28,
+    "shopping": 49,
+    "park": 22
+  },
+  "chofu": {
+    "izakaya": 29,
+    "cafe_lunch": 34,
+    "karaoke": 12,
+    "cinema": 10,
+    "amusement": 31,
+    "shopping": 30,
+    "park": 17
+  },
+  "fuchu": {
+    "izakaya": 33,
+    "cafe_lunch": 44,
+    "karaoke": 14,
+    "cinema": 0,
+    "amusement": 24,
+    "shopping": 38,
+    "park": 17
+  },
+  "kokubunji": {
+    "izakaya": 36,
+    "cafe_lunch": 37,
+    "karaoke": 15,
+    "cinema": 5,
+    "amusement": 23,
+    "shopping": 34,
+    "park": 17
+  },
+  "seisekisakuragaoka": {
+    "izakaya": 20,
+    "cafe_lunch": 34,
+    "karaoke": 8,
+    "cinema": 8,
+    "amusement": 16,
+    "shopping": 28,
+    "park": 16
+  },
+  "tama_center": {
+    "izakaya": 20,
+    "cafe_lunch": 35,
+    "karaoke": 9,
+    "cinema": 0,
+    "amusement": 22,
+    "shopping": 32,
+    "park": 16
+  }
+}

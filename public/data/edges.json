@@ -1,0 +1,1731 @@
+[
+  {
+    "from": "tokyo",
+    "to": "kanda",
+    "minutes": 2,
+    "lines": [
+      "JR山手線",
+      "JR京浜東北線",
+      "JR中央線快速"
+    ]
+  },
+  {
+    "from": "kanda",
+    "to": "akihabara",
+    "minutes": 2,
+    "lines": [
+      "JR山手線",
+      "JR京浜東北線",
+      "JR総武線"
+    ]
+  },
+  {
+    "from": "akihabara",
+    "to": "ueno",
+    "minutes": 4,
+    "lines": [
+      "JR山手線",
+      "JR京浜東北線"
+    ]
+  },
+  {
+    "from": "ueno",
+    "to": "nippori",
+    "minutes": 4,
+    "lines": [
+      "JR山手線",
+      "JR京浜東北線"
+    ]
+  },
+  {
+    "from": "nippori",
+    "to": "sugamo",
+    "minutes": 5,
+    "lines": [
+      "JR山手線"
+    ]
+  },
+  {
+    "from": "sugamo",
+    "to": "ikebukuro",
+    "minutes": 4,
+    "lines": [
+      "JR山手線"
+    ]
+  },
+  {
+    "from": "ikebukuro",
+    "to": "shinjuku",
+    "minutes": 6,
+    "lines": [
+      "JR山手線",
+      "JR埼京線",
+      "JR湘南新宿ライン"
+    ],
+    "throughGroups": [
+      "jr-shonan-ueno-tokyo"
+    ]
+  },
+  {
+    "from": "shinjuku",
+    "to": "harajuku",
+    "minutes": 4,
+    "lines": [
+      "JR山手線"
+    ]
+  },
+  {
+    "from": "harajuku",
+    "to": "shibuya",
+    "minutes": 3,
+    "lines": [
+      "JR山手線"
+    ]
+  },
+  {
+    "from": "shibuya",
+    "to": "ebisu",
+    "minutes": 2,
+    "lines": [
+      "JR山手線",
+      "JR埼京線"
+    ]
+  },
+  {
+    "from": "ebisu",
+    "to": "meguro",
+    "minutes": 3,
+    "lines": [
+      "JR山手線"
+    ]
+  },
+  {
+    "from": "meguro",
+    "to": "gotanda",
+    "minutes": 2,
+    "lines": [
+      "JR山手線"
+    ]
+  },
+  {
+    "from": "gotanda",
+    "to": "osaki",
+    "minutes": 2,
+    "lines": [
+      "JR山手線"
+    ]
+  },
+  {
+    "from": "osaki",
+    "to": "shinagawa",
+    "minutes": 2,
+    "lines": [
+      "JR山手線"
+    ]
+  },
+  {
+    "from": "shinagawa",
+    "to": "tamachi",
+    "minutes": 3,
+    "lines": [
+      "JR山手線",
+      "JR京浜東北線"
+    ]
+  },
+  {
+    "from": "tamachi",
+    "to": "hamamatsucho",
+    "minutes": 2,
+    "lines": [
+      "JR山手線",
+      "JR京浜東北線"
+    ]
+  },
+  {
+    "from": "hamamatsucho",
+    "to": "shimbashi",
+    "minutes": 2,
+    "lines": [
+      "JR山手線",
+      "JR京浜東北線"
+    ]
+  },
+  {
+    "from": "shimbashi",
+    "to": "yurakucho",
+    "minutes": 2,
+    "lines": [
+      "JR山手線",
+      "JR京浜東北線"
+    ]
+  },
+  {
+    "from": "yurakucho",
+    "to": "tokyo",
+    "minutes": 2,
+    "lines": [
+      "JR山手線",
+      "JR京浜東北線"
+    ]
+  },
+  {
+    "from": "kanda",
+    "to": "ochanomizu",
+    "minutes": 2,
+    "lines": [
+      "JR中央線快速",
+      "JR中央・総武線"
+    ]
+  },
+  {
+    "from": "ochanomizu",
+    "to": "yotsuya",
+    "minutes": 4,
+    "lines": [
+      "JR中央線快速",
+      "JR中央・総武線"
+    ]
+  },
+  {
+    "from": "yotsuya",
+    "to": "shinjuku",
+    "minutes": 5,
+    "lines": [
+      "JR中央線快速",
+      "JR中央・総武線",
+      "東京メトロ丸ノ内線"
+    ]
+  },
+  {
+    "from": "shinjuku",
+    "to": "nakano",
+    "minutes": 5,
+    "lines": [
+      "JR中央線快速",
+      "JR中央・総武線"
+    ]
+  },
+  {
+    "from": "nakano",
+    "to": "koenji",
+    "minutes": 3,
+    "lines": [
+      "JR中央・総武線"
+    ]
+  },
+  {
+    "from": "koenji",
+    "to": "ogikubo",
+    "minutes": 3,
+    "lines": [
+      "JR中央・総武線"
+    ]
+  },
+  {
+    "from": "ogikubo",
+    "to": "kichijoji",
+    "minutes": 6,
+    "lines": [
+      "JR中央線快速",
+      "JR中央・総武線"
+    ]
+  },
+  {
+    "from": "kichijoji",
+    "to": "kokubunji",
+    "minutes": 10,
+    "lines": [
+      "JR中央線快速",
+      "JR中央・総武線"
+    ]
+  },
+  {
+    "from": "kokubunji",
+    "to": "tachikawa",
+    "minutes": 8,
+    "lines": [
+      "JR中央線快速"
+    ]
+  },
+  {
+    "from": "tachikawa",
+    "to": "hachioji",
+    "minutes": 12,
+    "lines": [
+      "JR中央線快速"
+    ]
+  },
+  {
+    "from": "shinjuku",
+    "to": "kichijoji",
+    "minutes": 16,
+    "lines": [
+      "JR中央線快速"
+    ]
+  },
+  {
+    "from": "ochanomizu",
+    "to": "akihabara",
+    "minutes": 4,
+    "lines": [
+      "JR中央・総武線"
+    ]
+  },
+  {
+    "from": "tokyo",
+    "to": "akihabara",
+    "minutes": 4,
+    "lines": [
+      "JR総武線"
+    ]
+  },
+  {
+    "from": "akihabara",
+    "to": "kinshicho",
+    "minutes": 6,
+    "lines": [
+      "JR総武線快速",
+      "JR中央・総武線"
+    ]
+  },
+  {
+    "from": "kinshicho",
+    "to": "funabashi",
+    "minutes": 16,
+    "lines": [
+      "JR総武線快速"
+    ]
+  },
+  {
+    "from": "funabashi",
+    "to": "tsudanuma",
+    "minutes": 4,
+    "lines": [
+      "JR総武線快速",
+      "JR中央・総武線"
+    ]
+  },
+  {
+    "from": "tsudanuma",
+    "to": "chiba",
+    "minutes": 10,
+    "lines": [
+      "JR総武線快速"
+    ]
+  },
+  {
+    "from": "tokyo",
+    "to": "kinshicho",
+    "minutes": 7,
+    "lines": [
+      "JR総武線快速"
+    ]
+  },
+  {
+    "from": "funabashi",
+    "to": "nishifunabashi",
+    "minutes": 4,
+    "lines": [
+      "JR総武線",
+      "JR武蔵野線"
+    ]
+  },
+  {
+    "from": "nishifunabashi",
+    "to": "ichikawa",
+    "minutes": 8,
+    "lines": [
+      "JR総武線"
+    ]
+  },
+  {
+    "from": "ichikawa",
+    "to": "motoyawata",
+    "minutes": 4,
+    "lines": [
+      "JR総武線"
+    ]
+  },
+  {
+    "from": "motoyawata",
+    "to": "nishifunabashi",
+    "minutes": 6,
+    "lines": [
+      "JR総武線"
+    ]
+  },
+  {
+    "from": "nishifunabashi",
+    "to": "minamikoshigaya",
+    "minutes": 25,
+    "lines": [
+      "JR武蔵野線"
+    ]
+  },
+  {
+    "from": "minamikoshigaya",
+    "to": "musashiurawa",
+    "minutes": 18,
+    "lines": [
+      "JR武蔵野線"
+    ]
+  },
+  {
+    "from": "musashiurawa",
+    "to": "minamiurawa",
+    "minutes": 3,
+    "lines": [
+      "JR武蔵野線"
+    ]
+  },
+  {
+    "from": "musashiurawa",
+    "to": "urawa",
+    "minutes": 7,
+    "lines": [
+      "JR埼京線"
+    ]
+  },
+  {
+    "from": "musashiurawa",
+    "to": "omiya",
+    "minutes": 12,
+    "lines": [
+      "JR埼京線"
+    ]
+  },
+  {
+    "from": "minamiurawa",
+    "to": "urawa",
+    "minutes": 3,
+    "lines": [
+      "JR京浜東北線"
+    ]
+  },
+  {
+    "from": "minamiurawa",
+    "to": "kawaguchi",
+    "minutes": 6,
+    "lines": [
+      "JR京浜東北線"
+    ]
+  },
+  {
+    "from": "kawaguchi",
+    "to": "akabane",
+    "minutes": 6,
+    "lines": [
+      "JR京浜東北線"
+    ]
+  },
+  {
+    "from": "akabane",
+    "to": "ueno",
+    "minutes": 16,
+    "lines": [
+      "JR京浜東北線",
+      "JR上野東京ライン"
+    ],
+    "throughGroups": [
+      "jr-shonan-ueno-tokyo"
+    ]
+  },
+  {
+    "from": "ueno",
+    "to": "tokyo",
+    "minutes": 8,
+    "lines": [
+      "JR上野東京ライン"
+    ],
+    "throughGroups": [
+      "jr-shonan-ueno-tokyo"
+    ]
+  },
+  {
+    "from": "tokyo",
+    "to": "shinagawa",
+    "minutes": 8,
+    "lines": [
+      "JR東海道線",
+      "JR横須賀線",
+      "JR京浜東北線",
+      "JR上野東京ライン"
+    ],
+    "throughGroups": [
+      "jr-shonan-ueno-tokyo"
+    ]
+  },
+  {
+    "from": "shinagawa",
+    "to": "yokohama",
+    "minutes": 17,
+    "lines": [
+      "JR東海道線",
+      "JR横須賀線",
+      "JR湘南新宿ライン",
+      "京急本線"
+    ],
+    "throughGroups": [
+      "jr-shonan-ueno-tokyo",
+      "keikyu-asakusa"
+    ]
+  },
+  {
+    "from": "yokohama",
+    "to": "totsuka",
+    "minutes": 6,
+    "lines": [
+      "JR東海道線",
+      "JR横須賀線",
+      "JR湘南新宿ライン"
+    ],
+    "throughGroups": [
+      "jr-shonan-ueno-tokyo"
+    ]
+  },
+  {
+    "from": "totsuka",
+    "to": "ofuna",
+    "minutes": 5,
+    "lines": [
+      "JR東海道線",
+      "JR横須賀線",
+      "JR湘南新宿ライン"
+    ],
+    "throughGroups": [
+      "jr-shonan-ueno-tokyo"
+    ]
+  },
+  {
+    "from": "ofuna",
+    "to": "fujisawa",
+    "minutes": 6,
+    "lines": [
+      "JR東海道線",
+      "JR横須賀線"
+    ],
+    "throughGroups": [
+      "jr-shonan-ueno-tokyo"
+    ]
+  },
+  {
+    "from": "shimbashi",
+    "to": "shinagawa",
+    "minutes": 9,
+    "lines": [
+      "JR東海道線",
+      "JR横須賀線",
+      "JR京浜東北線",
+      "都営浅草線",
+      "京急本線"
+    ],
+    "throughGroups": [
+      "jr-shonan-ueno-tokyo",
+      "keisei-hokuso-asakusa",
+      "keikyu-asakusa"
+    ]
+  },
+  {
+    "from": "tokyo",
+    "to": "shimbashi",
+    "minutes": 3,
+    "lines": [
+      "JR東海道線",
+      "JR横須賀線",
+      "JR京浜東北線",
+      "JR山手線"
+    ]
+  },
+  {
+    "from": "shinagawa",
+    "to": "kawasaki",
+    "minutes": 10,
+    "lines": [
+      "JR東海道線",
+      "JR京浜東北線"
+    ]
+  },
+  {
+    "from": "kawasaki",
+    "to": "yokohama",
+    "minutes": 8,
+    "lines": [
+      "JR東海道線",
+      "JR京浜東北線"
+    ]
+  },
+  {
+    "from": "kawasaki",
+    "to": "musashikosugi",
+    "minutes": 8,
+    "lines": [
+      "JR南武線"
+    ]
+  },
+  {
+    "from": "musashikosugi",
+    "to": "mizonokuchi",
+    "minutes": 12,
+    "lines": [
+      "JR南武線"
+    ]
+  },
+  {
+    "from": "mizonokuchi",
+    "to": "noborito",
+    "minutes": 7,
+    "lines": [
+      "JR南武線"
+    ]
+  },
+  {
+    "from": "musashikosugi",
+    "to": "yokohama",
+    "minutes": 16,
+    "lines": [
+      "東急東横線"
+    ],
+    "throughGroups": [
+      "tobu-tojo-fukutoshin",
+      "seibu-ikebukuro-fukutoshin",
+      "tokyu-toyoko-fukutoshin",
+      "tokyu-toyoko-minatomirai"
+    ]
+  },
+  {
+    "from": "shibuya",
+    "to": "yokohama",
+    "minutes": 26,
+    "lines": [
+      "東急東横線"
+    ],
+    "throughGroups": [
+      "tobu-tojo-fukutoshin",
+      "seibu-ikebukuro-fukutoshin",
+      "tokyu-toyoko-fukutoshin",
+      "tokyu-toyoko-minatomirai"
+    ]
+  },
+  {
+    "from": "shibuya",
+    "to": "musashikosugi",
+    "minutes": 18,
+    "lines": [
+      "東急東横線"
+    ],
+    "throughGroups": [
+      "tobu-tojo-fukutoshin",
+      "seibu-ikebukuro-fukutoshin",
+      "tokyu-toyoko-fukutoshin",
+      "tokyu-toyoko-minatomirai"
+    ]
+  },
+  {
+    "from": "shibuya",
+    "to": "nakameguro",
+    "minutes": 3,
+    "lines": [
+      "東急東横線",
+      "東京メトロ日比谷線"
+    ],
+    "throughGroups": [
+      "tobu-tojo-fukutoshin",
+      "seibu-ikebukuro-fukutoshin",
+      "tokyu-toyoko-fukutoshin"
+    ]
+  },
+  {
+    "from": "nakameguro",
+    "to": "jiyugaoka",
+    "minutes": 7,
+    "lines": [
+      "東急東横線"
+    ],
+    "throughGroups": [
+      "tobu-tojo-fukutoshin",
+      "seibu-ikebukuro-fukutoshin",
+      "tokyu-toyoko-fukutoshin"
+    ]
+  },
+  {
+    "from": "jiyugaoka",
+    "to": "musashikosugi",
+    "minutes": 8,
+    "lines": [
+      "東急東横線"
+    ],
+    "throughGroups": [
+      "tobu-tojo-fukutoshin",
+      "seibu-ikebukuro-fukutoshin",
+      "tokyu-toyoko-fukutoshin"
+    ]
+  },
+  {
+    "from": "jiyugaoka",
+    "to": "futakotamagawa",
+    "minutes": 4,
+    "lines": [
+      "東急大井町線"
+    ]
+  },
+  {
+    "from": "futakotamagawa",
+    "to": "mizonokuchi",
+    "minutes": 8,
+    "lines": [
+      "東急田園都市線"
+    ]
+  },
+  {
+    "from": "shibuya",
+    "to": "futakotamagawa",
+    "minutes": 12,
+    "lines": [
+      "東急田園都市線"
+    ]
+  },
+  {
+    "from": "hiyoshi",
+    "to": "musashikosugi",
+    "minutes": 6,
+    "lines": [
+      "東急東横線"
+    ],
+    "throughGroups": [
+      "tobu-tojo-fukutoshin",
+      "seibu-ikebukuro-fukutoshin",
+      "tokyu-toyoko-fukutoshin"
+    ]
+  },
+  {
+    "from": "hiyoshi",
+    "to": "kikuna",
+    "minutes": 7,
+    "lines": [
+      "東急東横線"
+    ],
+    "throughGroups": [
+      "tobu-tojo-fukutoshin",
+      "seibu-ikebukuro-fukutoshin",
+      "tokyu-toyoko-fukutoshin"
+    ]
+  },
+  {
+    "from": "kikuna",
+    "to": "yokohama",
+    "minutes": 10,
+    "lines": [
+      "東急東横線"
+    ],
+    "throughGroups": [
+      "tobu-tojo-fukutoshin",
+      "seibu-ikebukuro-fukutoshin",
+      "tokyu-toyoko-fukutoshin"
+    ]
+  },
+  {
+    "from": "kikuna",
+    "to": "shinyokohama",
+    "minutes": 6,
+    "lines": [
+      "JR横浜線"
+    ]
+  },
+  {
+    "from": "shinyokohama",
+    "to": "yokohama",
+    "minutes": 8,
+    "lines": [
+      "JR横浜線"
+    ]
+  },
+  {
+    "from": "shinyokohama",
+    "to": "hiyoshi",
+    "minutes": 8,
+    "lines": [
+      "東急新横浜線"
+    ]
+  },
+  {
+    "from": "ofuna",
+    "to": "kikuna",
+    "minutes": 15,
+    "lines": [
+      "JR横須賀線"
+    ]
+  },
+  {
+    "from": "osaki",
+    "to": "shibuya",
+    "minutes": 6,
+    "lines": [
+      "JR埼京線",
+      "JR湘南新宿ライン"
+    ],
+    "throughGroups": [
+      "jr-shonan-ueno-tokyo"
+    ]
+  },
+  {
+    "from": "shinjuku",
+    "to": "yokohama",
+    "minutes": 30,
+    "lines": [
+      "JR湘南新宿ライン"
+    ],
+    "throughGroups": [
+      "jr-shonan-ueno-tokyo"
+    ]
+  },
+  {
+    "from": "shinjuku",
+    "to": "akabane",
+    "minutes": 18,
+    "lines": [
+      "JR埼京線"
+    ]
+  },
+  {
+    "from": "shinjuku",
+    "to": "omiya",
+    "minutes": 25,
+    "lines": [
+      "JR埼京線"
+    ]
+  },
+  {
+    "from": "shinjuku",
+    "to": "hachioji",
+    "minutes": 32,
+    "lines": [
+      "JR中央線快速"
+    ]
+  },
+  {
+    "from": "otemachi",
+    "to": "tokyo",
+    "minutes": 3,
+    "lines": [
+      "東京メトロ丸ノ内線"
+    ]
+  },
+  {
+    "from": "otemachi",
+    "to": "ginza",
+    "minutes": 5,
+    "lines": [
+      "東京メトロ丸ノ内線"
+    ]
+  },
+  {
+    "from": "otemachi",
+    "to": "iidabashi",
+    "minutes": 6,
+    "lines": [
+      "東京メトロ東西線"
+    ]
+  },
+  {
+    "from": "iidabashi",
+    "to": "ichigaya",
+    "minutes": 4,
+    "lines": [
+      "東京メトロ南北線",
+      "東京メトロ有楽町線"
+    ]
+  },
+  {
+    "from": "ichigaya",
+    "to": "yotsuya",
+    "minutes": 3,
+    "lines": [
+      "東京メトロ南北線"
+    ]
+  },
+  {
+    "from": "roppongi",
+    "to": "ebisu",
+    "minutes": 5,
+    "lines": [
+      "東京メトロ日比谷線"
+    ]
+  },
+  {
+    "from": "roppongi",
+    "to": "ginza",
+    "minutes": 9,
+    "lines": [
+      "東京メトロ日比谷線"
+    ]
+  },
+  {
+    "from": "roppongi",
+    "to": "shimbashi",
+    "minutes": 7,
+    "lines": [
+      "東京メトロ日比谷線"
+    ]
+  },
+  {
+    "from": "roppongi",
+    "to": "omotesando",
+    "minutes": 5,
+    "lines": [
+      "東京メトロ千代田線"
+    ],
+    "throughGroups": [
+      "odakyu-chiyoda"
+    ]
+  },
+  {
+    "from": "omotesando",
+    "to": "shibuya",
+    "minutes": 2,
+    "lines": [
+      "東京メトロ半蔵門線",
+      "東京メトロ銀座線"
+    ]
+  },
+  {
+    "from": "omotesando",
+    "to": "harajuku",
+    "minutes": 3,
+    "lines": [
+      "東京メトロ千代田線"
+    ]
+  },
+  {
+    "from": "ginza",
+    "to": "tokyo",
+    "minutes": 3,
+    "lines": [
+      "東京メトロ丸ノ内線"
+    ]
+  },
+  {
+    "from": "ginza",
+    "to": "shimbashi",
+    "minutes": 3,
+    "lines": [
+      "東京メトロ銀座線"
+    ]
+  },
+  {
+    "from": "ginza",
+    "to": "yurakucho",
+    "minutes": 3,
+    "lines": [
+      "東京メトロ有楽町線"
+    ]
+  },
+  {
+    "from": "tamachi",
+    "to": "meguro",
+    "minutes": 7,
+    "lines": [
+      "都営三田線",
+      "東急目黒線"
+    ],
+    "throughGroups": [
+      "tokyu-meguro-toei"
+    ]
+  },
+  {
+    "from": "meguro",
+    "to": "musashikosugi",
+    "minutes": 15,
+    "lines": [
+      "東急目黒線"
+    ],
+    "throughGroups": [
+      "tokyu-meguro-toei"
+    ]
+  },
+  {
+    "from": "shimbashi",
+    "to": "tamachi",
+    "minutes": 8,
+    "lines": [
+      "都営三田線"
+    ]
+  },
+  {
+    "from": "asakusa",
+    "to": "ueno",
+    "minutes": 5,
+    "lines": [
+      "東京メトロ銀座線"
+    ]
+  },
+  {
+    "from": "asakusa",
+    "to": "ginza",
+    "minutes": 17,
+    "lines": [
+      "東京メトロ銀座線"
+    ]
+  },
+  {
+    "from": "asakusa",
+    "to": "oshiage",
+    "minutes": 5,
+    "lines": [
+      "都営浅草線"
+    ],
+    "throughGroups": [
+      "keisei-hokuso-asakusa"
+    ]
+  },
+  {
+    "from": "asakusa",
+    "to": "shimbashi",
+    "minutes": 9,
+    "lines": [
+      "都営浅草線"
+    ],
+    "throughGroups": [
+      "keisei-hokuso-asakusa"
+    ]
+  },
+  {
+    "from": "oshiage",
+    "to": "kinshicho",
+    "minutes": 3,
+    "lines": [
+      "東京メトロ半蔵門線"
+    ]
+  },
+  {
+    "from": "oshiage",
+    "to": "toyosu",
+    "minutes": 12,
+    "lines": [
+      "東京メトロ半蔵門線"
+    ]
+  },
+  {
+    "from": "toyosu",
+    "to": "yurakucho",
+    "minutes": 8,
+    "lines": [
+      "東京メトロ有楽町線"
+    ]
+  },
+  {
+    "from": "toyosu",
+    "to": "shimbashi",
+    "minutes": 15,
+    "lines": [
+      "ゆりかもめ"
+    ]
+  },
+  {
+    "from": "oshiage",
+    "to": "aoto",
+    "minutes": 8,
+    "lines": [
+      "京成押上線"
+    ],
+    "throughGroups": [
+      "keisei-hokuso-asakusa"
+    ]
+  },
+  {
+    "from": "ueno",
+    "to": "keiseitakasago",
+    "minutes": 16,
+    "lines": [
+      "京成本線"
+    ],
+    "throughGroups": [
+      "keisei-hokuso-asakusa"
+    ]
+  },
+  {
+    "from": "keiseitakasago",
+    "to": "aoto",
+    "minutes": 3,
+    "lines": [
+      "京成本線"
+    ],
+    "throughGroups": [
+      "keisei-hokuso-asakusa"
+    ]
+  },
+  {
+    "from": "keiseitakasago",
+    "to": "funabashi",
+    "minutes": 12,
+    "lines": [
+      "京成本線"
+    ],
+    "throughGroups": [
+      "keisei-hokuso-asakusa"
+    ]
+  },
+  {
+    "from": "keiseitakasago",
+    "to": "shinkamagaya",
+    "minutes": 6,
+    "lines": [
+      "北総線"
+    ],
+    "throughGroups": [
+      "keisei-hokuso-asakusa"
+    ]
+  },
+  {
+    "from": "shinkamagaya",
+    "to": "chiba_newtown_central",
+    "minutes": 8,
+    "lines": [
+      "北総線"
+    ],
+    "throughGroups": [
+      "keisei-hokuso-asakusa"
+    ]
+  },
+  {
+    "from": "shinkamagaya",
+    "to": "matsudo",
+    "minutes": 14,
+    "lines": [
+      "新京成線"
+    ]
+  },
+  {
+    "from": "akihabara",
+    "to": "kitasenju",
+    "minutes": 8,
+    "lines": [
+      "つくばエクスプレス"
+    ]
+  },
+  {
+    "from": "kitasenju",
+    "to": "nagareyama_otakanomori",
+    "minutes": 20,
+    "lines": [
+      "つくばエクスプレス"
+    ]
+  },
+  {
+    "from": "nagareyama_otakanomori",
+    "to": "chiba_newtown_central",
+    "minutes": 15,
+    "lines": [
+      "つくばエクスプレス"
+    ]
+  },
+  {
+    "from": "kitasenju",
+    "to": "ginza",
+    "minutes": 18,
+    "lines": [
+      "東京メトロ日比谷線"
+    ],
+    "throughGroups": [
+      "tobu-skytree-hibiya"
+    ]
+  },
+  {
+    "from": "asakusa",
+    "to": "kitasenju",
+    "minutes": 8,
+    "lines": [
+      "東武スカイツリーライン"
+    ],
+    "throughGroups": [
+      "tobu-skytree-hibiya"
+    ]
+  },
+  {
+    "from": "kitasenju",
+    "to": "soka",
+    "minutes": 15,
+    "lines": [
+      "東武スカイツリーライン"
+    ],
+    "throughGroups": [
+      "tobu-skytree-hibiya"
+    ]
+  },
+  {
+    "from": "soka",
+    "to": "koshigaya",
+    "minutes": 7,
+    "lines": [
+      "東武スカイツリーライン"
+    ],
+    "throughGroups": [
+      "tobu-skytree-hibiya"
+    ]
+  },
+  {
+    "from": "koshigaya",
+    "to": "kitakoshigaya",
+    "minutes": 4,
+    "lines": [
+      "東武スカイツリーライン"
+    ],
+    "throughGroups": [
+      "tobu-skytree-hibiya"
+    ]
+  },
+  {
+    "from": "kitakoshigaya",
+    "to": "kasukabe",
+    "minutes": 9,
+    "lines": [
+      "東武スカイツリーライン"
+    ],
+    "throughGroups": [
+      "tobu-skytree-hibiya"
+    ]
+  },
+  {
+    "from": "koshigaya",
+    "to": "minamikoshigaya",
+    "minutes": 4,
+    "lines": [
+      "東武スカイツリーライン"
+    ],
+    "throughGroups": [
+      "tobu-skytree-hibiya"
+    ]
+  },
+  {
+    "from": "kitasenju",
+    "to": "matsudo",
+    "minutes": 12,
+    "lines": [
+      "JR常磐線快速"
+    ]
+  },
+  {
+    "from": "matsudo",
+    "to": "nippori",
+    "minutes": 18,
+    "lines": [
+      "JR常磐線快速"
+    ]
+  },
+  {
+    "from": "matsudo",
+    "to": "kashiwa",
+    "minutes": 10,
+    "lines": [
+      "JR常磐線快速"
+    ]
+  },
+  {
+    "from": "kashiwa",
+    "to": "nagareyama_otakanomori",
+    "minutes": 7,
+    "lines": [
+      "東武野田線"
+    ]
+  },
+  {
+    "from": "kashiwa",
+    "to": "shinkamagaya",
+    "minutes": 9,
+    "lines": [
+      "東武野田線"
+    ]
+  },
+  {
+    "from": "kashiwa",
+    "to": "kasukabe",
+    "minutes": 20,
+    "lines": [
+      "東武野田線"
+    ]
+  },
+  {
+    "from": "nagareyama_otakanomori",
+    "to": "shinkamagaya",
+    "minutes": 9,
+    "lines": [
+      "東武野田線"
+    ]
+  },
+  {
+    "from": "ueno",
+    "to": "kitasenju",
+    "minutes": 12,
+    "lines": [
+      "JR常磐線快速"
+    ]
+  },
+  {
+    "from": "kasukabe",
+    "to": "omiya",
+    "minutes": 30,
+    "lines": [
+      "東武野田線"
+    ]
+  },
+  {
+    "from": "koshigaya",
+    "to": "kasukabe",
+    "minutes": 9,
+    "lines": [
+      "東武スカイツリーライン"
+    ],
+    "throughGroups": [
+      "tobu-skytree-hibiya"
+    ]
+  },
+  {
+    "from": "tokyo",
+    "to": "maihama",
+    "minutes": 15,
+    "lines": [
+      "JR京葉線"
+    ]
+  },
+  {
+    "from": "maihama",
+    "to": "kaihinmakuhari",
+    "minutes": 17,
+    "lines": [
+      "JR京葉線"
+    ]
+  },
+  {
+    "from": "kaihinmakuhari",
+    "to": "chiba",
+    "minutes": 7,
+    "lines": [
+      "JR京葉線"
+    ]
+  },
+  {
+    "from": "omiya",
+    "to": "urawa",
+    "minutes": 8,
+    "lines": [
+      "JR京浜東北線",
+      "JR上野東京ライン"
+    ]
+  },
+  {
+    "from": "urawa",
+    "to": "akabane",
+    "minutes": 12,
+    "lines": [
+      "JR京浜東北線"
+    ]
+  },
+  {
+    "from": "omiya",
+    "to": "akabane",
+    "minutes": 20,
+    "lines": [
+      "JR京浜東北線",
+      "JR湘南新宿ライン"
+    ]
+  },
+  {
+    "from": "omiya",
+    "to": "ikebukuro",
+    "minutes": 26,
+    "lines": [
+      "JR埼京線"
+    ]
+  },
+  {
+    "from": "kawagoe",
+    "to": "omiya",
+    "minutes": 16,
+    "lines": [
+      "JR川越線"
+    ]
+  },
+  {
+    "from": "kawagoe",
+    "to": "ikebukuro",
+    "minutes": 30,
+    "lines": [
+      "東武東上線",
+      "JR川越線"
+    ],
+    "throughGroups": [
+      "tobu-tojo-fukutoshin",
+      "seibu-ikebukuro-fukutoshin",
+      "tokyu-toyoko-fukutoshin"
+    ]
+  },
+  {
+    "from": "kawagoe",
+    "to": "wakoshi",
+    "minutes": 24,
+    "lines": [
+      "東武東上線"
+    ],
+    "throughGroups": [
+      "tobu-tojo-fukutoshin",
+      "seibu-ikebukuro-fukutoshin",
+      "tokyu-toyoko-fukutoshin"
+    ]
+  },
+  {
+    "from": "kawagoe",
+    "to": "shiki",
+    "minutes": 20,
+    "lines": [
+      "東武東上線"
+    ],
+    "throughGroups": [
+      "tobu-tojo-fukutoshin",
+      "seibu-ikebukuro-fukutoshin",
+      "tokyu-toyoko-fukutoshin"
+    ]
+  },
+  {
+    "from": "wakoshi",
+    "to": "shiki",
+    "minutes": 5,
+    "lines": [
+      "東武東上線"
+    ],
+    "throughGroups": [
+      "tobu-tojo-fukutoshin",
+      "seibu-ikebukuro-fukutoshin",
+      "tokyu-toyoko-fukutoshin"
+    ]
+  },
+  {
+    "from": "wakoshi",
+    "to": "asakadai",
+    "minutes": 8,
+    "lines": [
+      "東武東上線"
+    ],
+    "throughGroups": [
+      "tobu-tojo-fukutoshin",
+      "seibu-ikebukuro-fukutoshin",
+      "tokyu-toyoko-fukutoshin"
+    ]
+  },
+  {
+    "from": "asakadai",
+    "to": "shiki",
+    "minutes": 3,
+    "lines": [
+      "東武東上線"
+    ],
+    "throughGroups": [
+      "tobu-tojo-fukutoshin",
+      "seibu-ikebukuro-fukutoshin",
+      "tokyu-toyoko-fukutoshin"
+    ]
+  },
+  {
+    "from": "asakadai",
+    "to": "ikebukuro",
+    "minutes": 22,
+    "lines": [
+      "東武東上線"
+    ],
+    "throughGroups": [
+      "tobu-tojo-fukutoshin",
+      "seibu-ikebukuro-fukutoshin",
+      "tokyu-toyoko-fukutoshin"
+    ]
+  },
+  {
+    "from": "ikebukuro",
+    "to": "wakoshi",
+    "minutes": 20,
+    "lines": [
+      "東京メトロ副都心線",
+      "東武東上線"
+    ],
+    "throughGroups": [
+      "tobu-tojo-fukutoshin",
+      "seibu-ikebukuro-fukutoshin",
+      "tokyu-toyoko-fukutoshin"
+    ]
+  },
+  {
+    "from": "ikebukuro",
+    "to": "shibuya",
+    "minutes": 16,
+    "lines": [
+      "東京メトロ副都心線"
+    ],
+    "throughGroups": [
+      "tobu-tojo-fukutoshin",
+      "seibu-ikebukuro-fukutoshin",
+      "tokyu-toyoko-fukutoshin"
+    ]
+  },
+  {
+    "from": "ikebukuro",
+    "to": "tokorozawa",
+    "minutes": 26,
+    "lines": [
+      "西武池袋線"
+    ],
+    "throughGroups": [
+      "tobu-tojo-fukutoshin",
+      "seibu-ikebukuro-fukutoshin",
+      "tokyu-toyoko-fukutoshin"
+    ]
+  },
+  {
+    "from": "takadanobaba",
+    "to": "tokorozawa",
+    "minutes": 32,
+    "lines": [
+      "西武新宿線"
+    ]
+  },
+  {
+    "from": "takadanobaba",
+    "to": "shinjuku",
+    "minutes": 5,
+    "lines": [
+      "JR山手線"
+    ]
+  },
+  {
+    "from": "takadanobaba",
+    "to": "ikebukuro",
+    "minutes": 9,
+    "lines": [
+      "JR山手線"
+    ]
+  },
+  {
+    "from": "noborito",
+    "to": "shinjuku",
+    "minutes": 16,
+    "lines": [
+      "小田急線"
+    ],
+    "throughGroups": [
+      "odakyu-chiyoda"
+    ]
+  },
+  {
+    "from": "shimokitazawa",
+    "to": "noborito",
+    "minutes": 18,
+    "lines": [
+      "小田急線"
+    ],
+    "throughGroups": [
+      "odakyu-chiyoda"
+    ]
+  },
+  {
+    "from": "shimokitazawa",
+    "to": "omotesando",
+    "minutes": 14,
+    "lines": [
+      "小田急線",
+      "東京メトロ千代田線"
+    ],
+    "throughGroups": [
+      "odakyu-chiyoda"
+    ]
+  },
+  {
+    "from": "shin_yurigaoka",
+    "to": "noborito",
+    "minutes": 12,
+    "lines": [
+      "小田急線"
+    ],
+    "throughGroups": [
+      "odakyu-chiyoda"
+    ]
+  },
+  {
+    "from": "machida",
+    "to": "shin_yurigaoka",
+    "minutes": 14,
+    "lines": [
+      "小田急線"
+    ],
+    "throughGroups": [
+      "odakyu-chiyoda"
+    ]
+  },
+  {
+    "from": "sagamiono",
+    "to": "machida",
+    "minutes": 6,
+    "lines": [
+      "小田急線"
+    ],
+    "throughGroups": [
+      "odakyu-chiyoda"
+    ]
+  },
+  {
+    "from": "ebina",
+    "to": "sagamiono",
+    "minutes": 10,
+    "lines": [
+      "小田急線"
+    ],
+    "throughGroups": [
+      "odakyu-chiyoda"
+    ]
+  },
+  {
+    "from": "shinjuku",
+    "to": "machida",
+    "minutes": 32,
+    "lines": [
+      "小田急線"
+    ],
+    "throughGroups": [
+      "odakyu-chiyoda"
+    ]
+  },
+  {
+    "from": "fujisawa",
+    "to": "ebina",
+    "minutes": 18,
+    "lines": [
+      "小田急江ノ島線"
+    ]
+  },
+  {
+    "from": "machida",
+    "to": "hashimoto",
+    "minutes": 10,
+    "lines": [
+      "JR横浜線"
+    ]
+  },
+  {
+    "from": "machida",
+    "to": "shinyokohama",
+    "minutes": 25,
+    "lines": [
+      "JR横浜線"
+    ]
+  },
+  {
+    "from": "hashimoto",
+    "to": "hachioji",
+    "minutes": 15,
+    "lines": [
+      "JR横浜線"
+    ]
+  },
+  {
+    "from": "tama_center",
+    "to": "shin_yurigaoka",
+    "minutes": 20,
+    "lines": [
+      "小田急多摩線"
+    ],
+    "throughGroups": [
+      "odakyu-chiyoda"
+    ]
+  },
+  {
+    "from": "hashimoto",
+    "to": "tama_center",
+    "minutes": 8,
+    "lines": [
+      "京王相模原線"
+    ]
+  },
+  {
+    "from": "shimokitazawa",
+    "to": "shinjuku",
+    "minutes": 7,
+    "lines": [
+      "京王井の頭線"
+    ]
+  },
+  {
+    "from": "shimokitazawa",
+    "to": "shibuya",
+    "minutes": 6,
+    "lines": [
+      "京王井の頭線"
+    ]
+  },
+  {
+    "from": "shimokitazawa",
+    "to": "kichijoji",
+    "minutes": 18,
+    "lines": [
+      "京王井の頭線"
+    ]
+  },
+  {
+    "from": "chofu",
+    "to": "shinjuku",
+    "minutes": 16,
+    "lines": [
+      "京王線"
+    ]
+  },
+  {
+    "from": "chofu",
+    "to": "fuchu",
+    "minutes": 6,
+    "lines": [
+      "京王線"
+    ]
+  },
+  {
+    "from": "chofu",
+    "to": "seisekisakuragaoka",
+    "minutes": 12,
+    "lines": [
+      "京王線"
+    ]
+  },
+  {
+    "from": "seisekisakuragaoka",
+    "to": "tama_center",
+    "minutes": 14,
+    "lines": [
+      "京王線"
+    ]
+  },
+  {
+    "from": "chofu",
+    "to": "tama_center",
+    "minutes": 18,
+    "lines": [
+      "京王相模原線"
+    ]
+  },
+  {
+    "from": "fuchu",
+    "to": "tachikawa",
+    "minutes": 18,
+    "lines": [
+      "JR南武線"
+    ]
+  },
+  {
+    "from": "tachikawa",
+    "to": "tama_center",
+    "minutes": 22,
+    "lines": [
+      "多摩モノレール"
+    ]
+  },
+  {
+    "from": "shinjuku",
+    "to": "fuchu",
+    "minutes": 22,
+    "lines": [
+      "京王線"
+    ]
+  }
+]

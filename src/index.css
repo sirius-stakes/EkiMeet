@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #f6f6f4;
+  --color-surface: #ffffff;
+  --color-line: #e2e2df;
+  --color-ink: #141517;
+  --color-muted: #5c6066;
+  --color-signal: #007a4d;
+  --color-signal-hover: #006640;
+  --font-sans: "Noto Sans JP", sans-serif;
+  --font-inter: "Inter", sans-serif;
+}
+
+:root {
+  --canvas: #f6f6f4;
+  --surface: #ffffff;
+  --border: #e2e2df;
+  --ink-primary: #141517;
+  --ink-muted: #5c6066;
+  --signal-green: #007a4d;
+  --signal-green-hover: #006640;
+  color-scheme: light;
+  font-family: "Noto Sans JP", sans-serif;
+  color: var(--ink-primary);
+  background-color: var(--canvas);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--canvas);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  color: #ffffff;
+  background-color: var(--signal-green);
+}
+
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .font-num {
+    font-family: "Inter", "Noto Sans JP", sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+}
