@@ -11,16 +11,7 @@ import type {
   StationEvaluation,
   TransitData,
 } from '../types/transit'
-
-export const PURPOSE_LABELS: Record<PurposeId, string> = {
-  izakaya: '居酒屋',
-  cafe_lunch: 'カフェ・ランチ',
-  karaoke: 'カラオケ',
-  cinema: '映画館',
-  amusement: '遊び・体験',
-  shopping: 'ショッピング',
-  park: '公園・散歩',
-}
+import { PURPOSE_LABELS } from './labels.ts'
 
 const TRANSFER_PENALTY: Record<PriorityMode, number> = {
   balance: 5,
@@ -370,19 +361,19 @@ function buildEvaluation(
   const purposeScores = computePurposeScores(data, station, purposes, maxCounts)
   const combinedScore = combinePurposeScores(purposeScores, purposes)
   const averageCost = mean(memberCosts)
-  const maxCost = Math.max(...memberCosts)
-  const minCost = Math.min(...memberCosts)
-  const maxTimeDifference = maxCost - minCost
-  const averageMinutes = mean(routes.map((route) => route.totalMinutes))
+  const maxCostDifference = Math.max(...memberCosts) - Math.min(...memberCosts)
+  const memberMinutes = routes.map((route) => route.totalMinutes)
+  const maxTimeDifference = Math.max(...memberMinutes) - Math.min(...memberMinutes)
+  const averageMinutes = mean(memberMinutes)
   const averageTransfers = mean(routes.map((route) => route.transfers))
 
   let totalCost: number
   if (priority === 'balance') {
-    totalCost = averageCost + maxTimeDifference * 0.6 - combinedScore * 4
+    totalCost = averageCost + maxCostDifference * 0.6 - combinedScore * 4
   } else if (priority === 'fastest') {
     totalCost = averageCost - combinedScore * 3
   } else {
-    totalCost = averageCost + maxTimeDifference * 0.4 - combinedScore * 3
+    totalCost = averageCost + maxCostDifference * 0.4 - combinedScore * 3
   }
 
   return {

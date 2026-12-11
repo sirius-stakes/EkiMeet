@@ -59,6 +59,13 @@ export interface MemberInput {
   extraMinutes: number
 }
 
+export interface SavedGroup {
+  id: string
+  name: string
+  members: MemberInput[]
+  createdAt: number
+}
+
 export interface MemberRouteDetail {
   memberId: string
   memberName: string

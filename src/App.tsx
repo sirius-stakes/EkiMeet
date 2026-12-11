@@ -1,61 +1,87 @@
-import { useEffect, useState } from 'react'
-import {
-  CheckCircle2,
-  Database,
-  GitBranch,
-  MapPin,
-  Route,
-  Search,
-  TrainFront,
-} from 'lucide-react'
-import type { TransitData } from './types/transit'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import type { ReactNode } from 'react'
+import { ArrowDown, ArrowRight, MapPin } from 'lucide-react'
+import type {
+  MemberInput,
+  PriorityMode,
+  PurposeId,
+  SavedGroup,
+  SearchMode,
+  SearchResult,
+  TransitData,
+} from './types/transit'
 import { loadTransitData } from './utils/loadData'
+import { searchStations } from './utils/pathfinder'
+import { PURPOSE_LABELS, PRIORITY_LABELS } from './utils/labels'
+import { createSampleMembers } from './utils/members'
+import {
+  createGroupId,
+  loadSavedGroups,
+  MAX_GROUPS,
+  persistSavedGroups,
+} from './utils/groups'
+import { formatInteger } from './utils/format'
+import { Header } from './components/Header'
+import { ModeTabs } from './components/ModeTabs'
+import { MemberForm } from './components/MemberForm'
+import { PurposeSelector } from './components/PurposeSelector'
+import { ComparePanel } from './components/ComparePanel'
+import { ConditionSummaryBar } from './components/ConditionSummaryBar'
+import { ResultCard } from './components/ResultCard'
+import { GroupDialog } from './components/GroupDialog'
 
-const foundations = [
-  {
-    icon: MapPin,
-    title: '駅データ',
-    body: '都心・千葉・埼玉・神奈川・多摩の主要95駅。読み・座標・路線・規模指標を収録。',
-  },
-  {
-    icon: GitBranch,
-    title: '双方向グラフ',
-    body: '主要路線181区間を実所要時間で接続。相互直通系統もエッジ単位で保持。',
-  },
-  {
-    icon: Database,
-    title: '3層データ',
-    body: '施設件数、実在スポットのキュレーション、駅規模の微補正を組み合わせて用途スコアを算出。',
-  },
-  {
-    icon: Route,
-    title: '探索エンジン',
-    body: '乗換ペナルティ付きダイクストラと、おまかせ推薦・候補比較の2モードを実装。',
-  },
-]
+interface SearchView {
+  result: SearchResult | null
+  error: string | null
+  insufficient: 'members' | 'purposes' | 'compare' | null
+}
 
-const engineRows = [
-  { label: '乗換考慮ダイクストラ', value: '準備完了' },
-  { label: '用途スコア（最大2用途）', value: '準備完了' },
-  { label: 'おまかせ推薦（上位5駅）', value: '準備完了' },
-  { label: '候補比較（2〜5駅）', value: '準備完了' },
-]
+interface EmptyStateProps {
+  title: string
+  description: string
+  actionLabel?: string
+  onAction?: () => void
+}
 
-function Metric({ value, unit, label }: { value: string; unit: string; label: string }) {
+function EmptyState({ title, description, actionLabel, onAction }: EmptyStateProps) {
   return (
-    <div className="px-5 py-4">
-      <div className="flex items-baseline gap-1.5">
-        <span className="font-num text-2xl font-semibold tabular-nums text-ink">{value}</span>
-        <span className="text-xs text-muted">{unit}</span>
-      </div>
-      <p className="mt-1 text-xs text-muted">{label}</p>
+    <div className="rounded-lg border border-line bg-surface px-5 py-10 text-center">
+      <MapPin size={20} className="mx-auto text-muted" aria-hidden="true" />
+      <h3 className="mt-3 text-sm font-bold text-ink">{title}</h3>
+      <p className="mx-auto mt-2 max-w-md text-xs leading-6 text-muted">{description}</p>
+      {actionLabel && onAction ? (
+        <button
+          type="button"
+          onClick={onAction}
+          className="mt-4 inline-flex h-9 items-center gap-1.5 rounded-md bg-signal px-3 text-xs font-medium text-white hover:bg-signal-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-signal focus-visible:ring-offset-2"
+        >
+          {actionLabel}
+          <ArrowRight size={13} aria-hidden="true" />
+        </button>
+      ) : null}
     </div>
   )
+}
+
+function scrollToSection(id: string) {
+  document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
 }
 
 export default function App() {
   const [data, setData] = useState<TransitData | null>(null)
   const [loadError, setLoadError] = useState<string | null>(null)
+  const [mode, setMode] = useState<SearchMode>('recommend')
+  const [members, setMembers] = useState<MemberInput[]>(() => createSampleMembers())
+  const [purposes, setPurposes] = useState<PurposeId[]>(['izakaya', 'karaoke'])
+  const [priority, setPriority] = useState<PriorityMode>('balance')
+  const [meetTime, setMeetTime] = useState('')
+  const [compareStationIds, setCompareStationIds] = useState<string[]>(['ikebukuro', 'akihabara'])
+  const [compareNote, setCompareNote] = useState('')
+  const [groups, setGroups] = useState<SavedGroup[]>(() => loadSavedGroups())
+  const [groupDialog, setGroupDialog] = useState<'save' | 'load' | null>(null)
+  const [notice, setNotice] = useState<string | null>(null)
+  const [inputsInView, setInputsInView] = useState(true)
+  const inputSectionRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
     let active = true
@@ -71,127 +97,355 @@ export default function App() {
     }
   }, [])
 
-  const stationCount = data ? String(data.stations.length) : '—'
-  const edgeCount = data ? String(data.edges.length) : '—'
+  useEffect(() => {
+    if (!notice) return
+    const timer = window.setTimeout(() => setNotice(null), 3800)
+    return () => window.clearTimeout(timer)
+  }, [notice])
+
+  useEffect(() => {
+    const updateVisibility = () => {
+      const node = inputSectionRef.current
+      if (!node) return
+      const rect = node.getBoundingClientRect()
+      setInputsInView(rect.bottom > 0 && rect.top < window.innerHeight)
+    }
+    updateVisibility()
+    window.addEventListener('scroll', updateVisibility, { passive: true })
+    window.addEventListener('resize', updateVisibility)
+    return () => {
+      window.removeEventListener('scroll', updateVisibility)
+      window.removeEventListener('resize', updateVisibility)
+    }
+  }, [])
+
+  const stationNameById = useMemo(
+    () =>
+      new Map<string, string>(
+        (data?.stations ?? []).map((station): [string, string] => [station.id, station.name]),
+      ),
+    [data],
+  )
+
+  const activeMembers = useMemo(
+    () => members.filter((member) => member.stationId.length > 0),
+    [members],
+  )
+
+  const searchView = useMemo<SearchView>(() => {
+    if (!data) return { result: null, error: null, insufficient: null }
+    if (activeMembers.length < 2) {
+      return { result: null, error: null, insufficient: 'members' }
+    }
+    if (mode === 'recommend' && purposes.length === 0) {
+      return { result: null, error: null, insufficient: 'purposes' }
+    }
+    if (mode === 'compare' && compareStationIds.length < 2) {
+      return { result: null, error: null, insufficient: 'compare' }
+    }
+
+    try {
+      const result = searchStations(data, {
+        members: activeMembers,
+        purposes: purposes.length > 0 ? purposes.slice(0, 2) : ['izakaya'],
+        priority,
+        mode,
+        compareStationIds: mode === 'compare' ? compareStationIds : undefined,
+      })
+      return { result, error: null, insufficient: null }
+    } catch (error) {
+      return {
+        result: null,
+        error: error instanceof Error ? error.message : '検索結果を計算できませんでした',
+        insufficient: null,
+      }
+    }
+  }, [data, activeMembers, purposes, priority, mode, compareStationIds])
+
+  const routeScale = useMemo(() => {
+    const routes = searchView.result?.results.flatMap((result) => result.memberRoutes) ?? []
+    if (routes.length === 0) return 30
+    return Math.max(30, ...routes.map((route) => route.totalMinutes))
+  }, [searchView.result])
+
+  const topResult = searchView.result?.results[0] ?? null
+  const memberStationNames = members.map(
+    (member) => stationNameById.get(member.stationId) ?? '駅未選択',
+  )
+  const purposeLabels = purposes.map((purpose) => PURPOSE_LABELS[purpose])
+  const compareStationNames = compareStationIds.map(
+    (stationId) => stationNameById.get(stationId) ?? '未設定',
+  )
+
+  const openGroupDialog = (intent: 'save' | 'load') => {
+    setGroups(loadSavedGroups())
+    setGroupDialog(intent)
+  }
+
+  const handleModeChange = (nextMode: SearchMode) => {
+    if (nextMode === 'compare' && purposes.length === 0) {
+      setPurposes(['izakaya'])
+    }
+    setMode(nextMode)
+  }
+
+  const handleCopyShare = async () => {
+    const url = window.location.href
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(url)
+        setNotice('URLをコピーしました。条件を含む共有URLはフェーズ3で対応予定です。')
+      } else {
+        setNotice('共有URLのコピーはフェーズ3で実装予定です。')
+      }
+    } catch {
+      setNotice('URLをコピーできませんでした。共有URL機能はフェーズ3で実装予定です。')
+    }
+  }
+
+  const handleSaveGroup = (name: string) => {
+    const trimmed = name.trim()
+    if (!trimmed) return
+    const group: SavedGroup = {
+      id: createGroupId(),
+      name: trimmed,
+      members: members.map((member) => ({ ...member })),
+      createdAt: Date.now(),
+    }
+    const next = [group, ...groups].slice(0, MAX_GROUPS)
+    setGroups(next)
+    const persisted = persistSavedGroups(next)
+    setGroupDialog(null)
+    setNotice(
+      persisted
+        ? `「${trimmed}」を保存しました。`
+        : '保存できませんでした。ブラウザの保存領域を確認してください。',
+    )
+  }
+
+  const handleLoadGroup = (group: SavedGroup) => {
+    setMembers(group.members.map((member) => ({ ...member })))
+    setGroupDialog(null)
+    setNotice(`「${group.name}」を読み込みました。`)
+  }
+
+  const handleDeleteGroup = (groupId: string) => {
+    const target = groups.find((group) => group.id === groupId)
+    const next = groups.filter((group) => group.id !== groupId)
+    setGroups(next)
+    persistSavedGroups(next)
+    setNotice(`「${target?.name ?? 'グループ'}」を削除しました。`)
+  }
+
+  const handleShowResults = () => {
+    scrollToSection('results')
+  }
+
+  let resultsContent: ReactNode
+  if (loadError) {
+    resultsContent = (
+      <EmptyState
+        title="データを読み込めませんでした"
+        description={loadError}
+      />
+    )
+  } else if (!data) {
+    resultsContent = (
+      <EmptyState
+        title="駅データを読み込み中です"
+        description="首都圏95駅の路線グラフと施設データを読み込んでいます。少しだけお待ちください。"
+      />
+    )
+  } else if (searchView.error) {
+    resultsContent = (
+      <EmptyState
+        title="検索結果を計算できませんでした"
+        description={searchView.error}
+      />
+    )
+  } else if (searchView.insufficient === 'members') {
+    resultsContent = (
+      <EmptyState
+        title="あと1人以上の出発駅を入力してください"
+        description="あと1人以上の出発駅を入力すると、ちょうどいい集合駅が表示されます。メンバー欄で駅名を選択するか、サンプル入力をお試しください。"
+        actionLabel="出発駅を入力する"
+        onAction={() => scrollToSection('inputs')}
+      />
+    )
+  } else if (searchView.insufficient === 'purposes') {
+    resultsContent = (
+      <EmptyState
+        title="目的を1つ以上選んでください"
+        description="居酒屋やカラオケなど、今回の目的を1つ以上選ぶと、施設データを織り込んだ推薦が表示されます。"
+        actionLabel="目的を選ぶ"
+        onAction={() => scrollToSection('inputs')}
+      />
+    )
+  } else if (searchView.insufficient === 'compare') {
+    resultsContent = (
+      <EmptyState
+        title="比較する候補駅を2駅以上追加してください"
+        description="候補駅の入力欄から駅名で検索して追加できます。まずは「例：池袋 vs 秋葉原」で雰囲気を確認することもできます。"
+        actionLabel="例：池袋 vs 秋葉原を設定"
+        onAction={() => setCompareStationIds(['ikebukuro', 'akihabara'])}
+      />
+    )
+  } else if (searchView.result && searchView.result.results.length > 0) {
+    resultsContent = (
+      <div className="space-y-4">
+        {searchView.result.results.map((result, index) => (
+          <ResultCard
+            key={result.candidateStationId}
+            result={result}
+            rank={index + 1}
+            routeScale={routeScale}
+            compareNote={mode === 'compare' ? compareNote : ''}
+          />
+        ))}
+      </div>
+    )
+  } else {
+    resultsContent = (
+      <EmptyState
+        title="条件に合う駅が見つかりませんでした"
+        description="駅や目的を少し変えて、もう一度お試しください。候補比較モードなら、比較する駅を入れ替えるのもおすすめです。"
+        actionLabel="条件を変更する"
+        onAction={() => scrollToSection('inputs')}
+      />
+    )
+  }
 
   return (
     <div className="min-h-screen bg-canvas text-ink">
-      <header className="border-b border-line bg-surface">
-        <div className="mx-auto flex max-w-4xl items-center justify-between gap-4 px-4 py-4 sm:px-6">
-          <div className="flex items-center gap-3">
-            <div className="flex h-9 w-9 items-center justify-center rounded-md bg-ink text-surface">
-              <TrainFront size={18} strokeWidth={1.8} aria-hidden="true" />
-            </div>
-            <div>
-              <p className="text-base font-bold leading-none tracking-tight">EkiMeet</p>
-              <p className="mt-1 text-xs text-muted">用途別 集合駅ファインダー</p>
-            </div>
-          </div>
-          <span className="rounded-md border border-line px-2.5 py-1 text-xs text-muted">
-            首都圏 95駅
-          </span>
-        </div>
-      </header>
+      <Header
+        onCopyShare={handleCopyShare}
+        onOpenGroups={() => openGroupDialog('load')}
+      />
 
-      <main className="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-12">
-        <p className="text-xs font-medium text-muted">フェーズ1 基盤・データ・探索ロジック</p>
-        <h1 className="mt-3 text-2xl font-bold leading-snug tracking-tight sm:text-3xl">
-          みんなの駅が、公平になる。
-        </h1>
-        <p className="mt-3 max-w-2xl text-sm leading-7 text-muted">
-          首都圏95駅の路線グラフと用途別の施設データから、乗換負担まで含めて公平な集合駅を計算します。
-          フェーズ1では、検索画面の土台となる静的データと探索エンジンを整備しました。
-        </p>
-
-        <section
-          className="mt-8 grid grid-cols-2 divide-x divide-y divide-line overflow-hidden rounded-lg border border-line bg-surface sm:grid-cols-4 sm:divide-y-0"
-          aria-label="収録データ"
+      {notice ? (
+        <div
+          role="status"
+          className="fixed left-1/2 top-20 z-50 w-[calc(100%-2rem)] max-w-sm -translate-x-1/2 rounded-md border border-line bg-surface px-4 py-2.5 text-center text-xs leading-5 text-ink"
         >
-          <Metric value={stationCount} unit="駅" label="駅メタデータ" />
-          <Metric value={edgeCount} unit="区間" label="双方向の路線エッジ" />
-          <Metric value="7" unit="用途" label="居酒屋から公園まで" />
-          <Metric value="3" unit="層" label="施設・スポット・規模" />
-        </section>
+          {notice}
+        </div>
+      ) : null}
 
-        {loadError ? (
-          <p className="mt-4 rounded-md border border-line bg-surface px-4 py-3 text-xs text-muted">
-            データ読み込み: {loadError}
-          </p>
-        ) : null}
-
-        <div className="mt-8 grid gap-5 lg:grid-cols-[1.1fr_0.9fr]">
-          <section className="rounded-lg border border-line bg-surface">
-            <div className="border-b border-line px-5 py-4">
-              <h2 className="text-sm font-bold">探索エンジンの状態</h2>
-              <p className="mt-1 text-xs text-muted">フェーズ1で実装した計算ロジック</p>
-            </div>
-            <ul className="divide-y divide-line">
-              {engineRows.map((row) => (
-                <li key={row.label} className="flex items-center justify-between gap-4 px-5 py-3.5">
-                  <span className="flex items-center gap-2.5 text-sm">
-                    <CheckCircle2 size={15} className="text-muted" aria-hidden="true" />
-                    {row.label}
-                  </span>
-                  <span className="shrink-0 rounded-md border border-line px-2 py-1 text-[11px] text-muted">
-                    {row.value}
-                  </span>
-                </li>
-              ))}
-            </ul>
-            <div className="border-t border-line px-5 py-4">
-              <p className="text-xs leading-6 text-muted">
-                検証は <span className="font-num text-ink">node scripts/validate-data.mjs</span> で実行。
-                グラフ到達性、未定義駅ID、代表3駅の探索、比較モードの用途非依存性を確認します。
-              </p>
-            </div>
-          </section>
-
-          <section className="rounded-lg border border-line bg-surface">
-            <div className="border-b border-line px-5 py-4">
-              <h2 className="text-sm font-bold">フェーズ1の構成</h2>
-              <p className="mt-1 text-xs text-muted">アプリ実行時の外部API通信はありません</p>
-            </div>
-            <ul className="divide-y divide-line">
-              {foundations.map((item) => {
-                const Icon = item.icon
-                return (
-                  <li key={item.title} className="flex gap-3 px-5 py-4">
-                    <Icon size={16} className="mt-0.5 shrink-0 text-muted" aria-hidden="true" />
-                    <div>
-                      <p className="text-sm font-medium">{item.title}</p>
-                      <p className="mt-1 text-xs leading-6 text-muted">{item.body}</p>
-                    </div>
-                  </li>
-                )
-              })}
-            </ul>
-          </section>
+      <main className="mx-auto max-w-6xl px-4 pb-28 pt-5 sm:px-6 lg:px-8 lg:pb-10 lg:pt-8">
+        <div className="lg:hidden">
+          <ModeTabs mode={mode} onChange={handleModeChange} />
         </div>
 
-        <section className="mt-8 rounded-lg border border-line bg-surface px-5 py-5">
-          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-            <div className="flex items-start gap-3">
-              <Search size={16} className="mt-0.5 shrink-0 text-muted" aria-hidden="true" />
-              <div>
-                <h2 className="text-sm font-bold">次のフェーズ</h2>
-                <p className="mt-1 text-xs leading-6 text-muted">
-                  メンバー・出発駅・用途・優先モードを選ぶ検索UIと、候補駅の比較表示を実装します。
-                </p>
-              </div>
-            </div>
-            <span className="shrink-0 rounded-md border border-line px-2.5 py-1.5 text-xs text-muted">
-              検索UIはフェーズ2
-            </span>
+        <div className="mt-5 lg:mt-0 lg:grid lg:grid-cols-[380px_minmax(0,1fr)] lg:items-start lg:gap-6">
+          <div id="inputs" ref={inputSectionRef} className="scroll-mt-20 space-y-4">
+            <MemberForm
+              stations={data?.stations ?? []}
+              members={members}
+              onChange={setMembers}
+              onOpenGroups={openGroupDialog}
+            />
+            <PurposeSelector
+              purposes={purposes}
+              onPurposesChange={setPurposes}
+              priority={priority}
+              onPriorityChange={setPriority}
+              meetTime={meetTime}
+              onMeetTimeChange={setMeetTime}
+              showPurposes={mode === 'recommend'}
+            />
           </div>
-        </section>
+
+          <section id="results" className="mt-6 scroll-mt-20 lg:mt-0" aria-label="検索結果">
+            <div className="hidden lg:block">
+              <ModeTabs mode={mode} onChange={handleModeChange} />
+            </div>
+
+            <div className="mt-4 space-y-4 lg:mt-6">
+              <ConditionSummaryBar
+                mode={mode}
+                memberStationNames={memberStationNames}
+                purposeLabels={purposeLabels}
+                compareStationNames={compareStationNames}
+                meetTime={meetTime}
+                onEdit={() => scrollToSection('inputs')}
+              />
+
+              <div className="flex flex-col gap-1.5 sm:flex-row sm:items-end sm:justify-between">
+                <div>
+                  <h2 className="text-base font-bold sm:text-lg">
+                    {mode === 'recommend' ? 'おすすめの集合駅' : '候補駅の比較結果'}
+                  </h2>
+                  <p className="mt-1 text-xs text-muted">
+                    {mode === 'recommend'
+                      ? `基準: ${PRIORITY_LABELS[priority]}${meetTime ? ` ・ ${meetTime} 集合` : ''}`
+                      : `移動条件のみで比較${meetTime ? ` ・ ${meetTime} 集合` : ''}`}
+                  </p>
+                </div>
+                {searchView.result ? (
+                  <p className="text-[11px] text-muted">
+                    <span className="font-num tabular-nums">{searchView.result.results.length}</span>駅を表示
+                  </p>
+                ) : null}
+              </div>
+
+              {mode === 'compare' ? (
+                <ComparePanel
+                  stations={data?.stations ?? []}
+                  compareStationIds={compareStationIds}
+                  onChange={setCompareStationIds}
+                  note={compareNote}
+                  onNoteChange={setCompareNote}
+                />
+              ) : null}
+
+              {mode === 'compare' && searchView.result?.compareReason ? (
+                <div className="rounded-md border border-line bg-surface px-3 py-2.5 text-[11px] leading-5 text-muted">
+                  {searchView.result.compareReason}
+                </div>
+              ) : null}
+
+              {resultsContent}
+            </div>
+          </section>
+        </div>
       </main>
 
       <footer className="border-t border-line">
-        <div className="mx-auto flex max-w-4xl flex-col gap-1 px-4 py-5 text-xs text-muted sm:flex-row sm:items-center sm:justify-between sm:px-6">
-          <p>EkiMeet — 首都圏の用途別 集合駅ファインダー</p>
-          <p>静的JSONのみで動作。外部APIキーは不要です。</p>
+        <div className="mx-auto max-w-6xl px-4 py-5 text-[11px] leading-5 text-muted sm:px-6 lg:px-8">
+          © OpenStreetMap contributors | 出典：国土数値情報（国土交通省） | 首都圏主要駅所要時間データ（日中標準・乗換目安含む概算）
         </div>
       </footer>
+
+      {topResult && inputsInView ? (
+        <button
+          type="button"
+          onClick={handleShowResults}
+          aria-label={`1位 ${topResult.station.name}の結果を見る`}
+          className="fixed inset-x-0 bottom-0 z-40 bg-signal px-4 pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 text-left text-white lg:hidden"
+        >
+          <span className="mx-auto flex max-w-6xl items-center justify-between gap-3">
+            <span className="min-w-0 truncate font-num text-sm font-medium tabular-nums">
+              1位: {topResult.station.name}（平均{formatInteger(topResult.averageMinutes)}分）
+            </span>
+            <span className="flex shrink-0 items-center gap-1 text-xs font-medium">
+              ｜結果を見る
+              <ArrowDown size={14} aria-hidden="true" />
+            </span>
+          </span>
+        </button>
+      ) : null}
+
+      <GroupDialog
+        open={groupDialog !== null}
+        intent={groupDialog ?? 'load'}
+        groups={groups}
+        members={members}
+        stations={data?.stations ?? []}
+        onClose={() => setGroupDialog(null)}
+        onSave={handleSaveGroup}
+        onLoad={handleLoadGroup}
+        onDelete={handleDeleteGroup}
+      />
     </div>
   )
 }
