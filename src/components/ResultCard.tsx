@@ -6,8 +6,14 @@ import {
   MapPin,
   Route as RouteIcon,
 } from 'lucide-react'
-import type { Station, StationEvaluation } from '../types/transit'
+import type { StationEvaluation } from '../types/transit'
 import { formatDecimal, formatInteger } from '../utils/format'
+import {
+  memberTransitUrl,
+  spotSearchUrl,
+  stationMapUrl,
+  yahooTransitUrl,
+} from '../utils/externalLinks'
 import { RouteBar } from './RouteBar'
 
 interface ResultCardProps {
@@ -15,25 +21,10 @@ interface ResultCardProps {
   rank: number
   routeScale: number
   compareNote: string
+  meetTime?: string
 }
 
-function stationMapUrl(station: Station, note: string): string {
-  const trimmed = note.trim()
-  if (!trimmed) {
-    return `https://www.google.com/maps/search/?api=1&query=${station.lat},${station.lng}`
-  }
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-    `${station.name} ${trimmed}`,
-  )}`
-}
-
-function transitUrl(fromStationName: string, toStationName: string): string {
-  return `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(
-    `${fromStationName}駅`,
-  )}&destination=${encodeURIComponent(`${toStationName}駅`)}&travelmode=transit`
-}
-
-export function ResultCard({ result, rank, routeScale, compareNote }: ResultCardProps) {
+export function ResultCard({ result, rank, routeScale, compareNote, meetTime }: ResultCardProps) {
   const [expanded, setExpanded] = useState(rank === 1)
 
   useEffect(() => {
@@ -100,7 +91,7 @@ export function ResultCard({ result, rank, routeScale, compareNote }: ResultCard
           </a>
           {primaryRoute ? (
             <a
-              href={transitUrl(primaryRoute.fromStationName, result.station.name)}
+              href={memberTransitUrl(primaryRoute.fromStationName, result.station.name)}
               target="_blank"
               rel="noreferrer"
               className="inline-flex h-9 items-center gap-1.5 rounded-md border border-line bg-surface px-3 text-xs font-medium text-ink hover:bg-canvas focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-signal"
@@ -149,16 +140,28 @@ export function ResultCard({ result, rank, routeScale, compareNote }: ResultCard
                           （{route.fromStationName}発{route.extraMinutes > 0 ? `＋${route.extraMinutes}分` : ''}）
                         </span>
                       </p>
-                      <a
-                        href={transitUrl(route.fromStationName, result.station.name)}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="inline-flex shrink-0 items-center gap-0.5 text-[10px] text-muted underline-offset-2 hover:text-ink hover:underline"
-                        aria-label={`${route.memberName}の経路をGoogleマップで開く`}
-                      >
-                        経路
-                        <ExternalLink size={9} aria-hidden="true" />
-                      </a>
+                      <span className="inline-flex shrink-0 items-center gap-2">
+                        <a
+                          href={yahooTransitUrl(route.fromStationName, result.station.name, meetTime)}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="inline-flex items-center gap-0.5 text-[10px] text-muted underline-offset-2 hover:text-ink hover:underline"
+                          aria-label={`${route.memberName}のYahoo!乗換案内を開く`}
+                        >
+                          Yahoo!乗換
+                          <ExternalLink size={9} aria-hidden="true" />
+                        </a>
+                        <a
+                          href={memberTransitUrl(route.fromStationName, result.station.name)}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="inline-flex items-center gap-0.5 text-[10px] text-muted underline-offset-2 hover:text-ink hover:underline"
+                          aria-label={`${route.memberName}の経路をGoogleマップで開く`}
+                        >
+                          Google
+                          <ExternalLink size={9} aria-hidden="true" />
+                        </a>
+                      </span>
                     </div>
                     <div className="mt-1">
                       <RouteBar
@@ -177,12 +180,15 @@ export function ResultCard({ result, rank, routeScale, compareNote }: ResultCard
                 <p className="text-[11px] font-medium text-ink">周辺の定番スポット</p>
                 <div className="mt-1.5 flex flex-wrap gap-1.5">
                   {result.spots.slice(0, 5).map((spot) => (
-                    <span
+                    <a
                       key={spot}
-                      className="rounded-md border border-line bg-surface px-2 py-1 text-[11px] text-muted"
+                      href={spotSearchUrl(result.station, spot)}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="rounded-md border border-line bg-surface px-2 py-1 text-[11px] text-muted hover:border-ink hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-signal"
                     >
                       {spot}
-                    </span>
+                    </a>
                   ))}
                 </div>
               </div>

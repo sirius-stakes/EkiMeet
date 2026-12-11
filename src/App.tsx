@@ -21,6 +21,13 @@ import {
   persistSavedGroups,
 } from './utils/groups'
 import { formatInteger } from './utils/format'
+import {
+  buildShareUrl,
+  copyTextToClipboard,
+  readShareState,
+  syncUrlFromState,
+  type ShareState,
+} from './utils/urlShare'
 import { Header } from './components/Header'
 import { ModeTabs } from './components/ModeTabs'
 import { MemberForm } from './components/MemberForm'
@@ -68,18 +75,26 @@ function scrollToSection(id: string) {
 }
 
 export default function App() {
+  const shared = useMemo(
+    () => (typeof window !== 'undefined' ? readShareState(window.location.search) : null),
+    [],
+  )
+
   const [data, setData] = useState<TransitData | null>(null)
   const [loadError, setLoadError] = useState<string | null>(null)
-  const [mode, setMode] = useState<SearchMode>('recommend')
-  const [members, setMembers] = useState<MemberInput[]>(() => createSampleMembers())
-  const [purposes, setPurposes] = useState<PurposeId[]>(['izakaya', 'karaoke'])
-  const [priority, setPriority] = useState<PriorityMode>('balance')
-  const [meetTime, setMeetTime] = useState('')
-  const [compareStationIds, setCompareStationIds] = useState<string[]>(['ikebukuro', 'akihabara'])
-  const [compareNote, setCompareNote] = useState('')
+  const [mode, setMode] = useState<SearchMode>(() => shared?.mode ?? 'recommend')
+  const [members, setMembers] = useState<MemberInput[]>(() => shared?.members ?? createSampleMembers())
+  const [purposes, setPurposes] = useState<PurposeId[]>(() => shared?.purposes ?? ['izakaya', 'karaoke'])
+  const [priority, setPriority] = useState<PriorityMode>(() => shared?.priority ?? 'balance')
+  const [meetTime, setMeetTime] = useState<string>(() => shared?.meetTime ?? '')
+  const [compareStationIds, setCompareStationIds] = useState<string[]>(
+    () => shared?.compareStationIds ?? ['ikebukuro', 'akihabara'],
+  )
+  const [compareNote, setCompareNote] = useState<string>(() => shared?.compareNote ?? '')
   const [groups, setGroups] = useState<SavedGroup[]>(() => loadSavedGroups())
   const [groupDialog, setGroupDialog] = useState<'save' | 'load' | null>(null)
   const [notice, setNotice] = useState<string | null>(null)
+  const [shareCopied, setShareCopied] = useState(false)
   const [inputsInView, setInputsInView] = useState(true)
   const inputSectionRef = useRef<HTMLDivElement>(null)
 
@@ -131,6 +146,23 @@ export default function App() {
     () => members.filter((member) => member.stationId.length > 0),
     [members],
   )
+
+  const shareState = useMemo<ShareState>(
+    () => ({
+      mode,
+      members,
+      purposes,
+      priority,
+      compareStationIds,
+      compareNote,
+      meetTime,
+    }),
+    [mode, members, purposes, priority, compareStationIds, compareNote, meetTime],
+  )
+
+  useEffect(() => {
+    syncUrlFromState(shareState)
+  }, [shareState])
 
   const searchView = useMemo<SearchView>(() => {
     if (!data) return { result: null, error: null, insufficient: null }
@@ -190,16 +222,13 @@ export default function App() {
   }
 
   const handleCopyShare = async () => {
-    const url = window.location.href
-    try {
-      if (navigator.clipboard?.writeText) {
-        await navigator.clipboard.writeText(url)
-        setNotice('URLをコピーしました。条件を含む共有URLはフェーズ3で対応予定です。')
-      } else {
-        setNotice('共有URLのコピーはフェーズ3で実装予定です。')
-      }
-    } catch {
-      setNotice('URLをコピーできませんでした。共有URL機能はフェーズ3で実装予定です。')
+    const url = buildShareUrl(shareState)
+    const ok = await copyTextToClipboard(url)
+    if (ok) {
+      setShareCopied(true)
+      window.setTimeout(() => setShareCopied(false), 2000)
+    } else {
+      setNotice('URLをコピーできませんでした')
     }
   }
 
@@ -300,6 +329,7 @@ export default function App() {
             rank={index + 1}
             routeScale={routeScale}
             compareNote={mode === 'compare' ? compareNote : ''}
+            meetTime={meetTime}
           />
         ))}
       </div>
@@ -318,6 +348,7 @@ export default function App() {
   return (
     <div className="min-h-screen bg-canvas text-ink">
       <Header
+        copied={shareCopied}
         onCopyShare={handleCopyShare}
         onOpenGroups={() => openGroupDialog('load')}
       />
