@@ -42,7 +42,7 @@ export function ResultCard({ result, rank, routeScale, compareNote, meetTime }: 
         <div className="flex items-start gap-3">
           <span
             className={`mt-0.5 inline-flex h-6 min-w-6 shrink-0 items-center justify-center rounded-md px-1.5 text-[11px] font-bold tabular-nums ${
-              isFirst ? 'bg-signal text-white' : 'bg-[#f0f0ec] text-ink'
+              isFirst ? 'bg-signal text-white' : 'bg-canvas text-ink'
             }`}
           >
             {rank}位

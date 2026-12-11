@@ -52,6 +52,8 @@ export function StationSearchInput({
   }, [selectedName])
 
   const matches = useMemo(() => filterStations(stations, query), [stations, query])
+  const activeOptionId =
+    open && matches.length > 0 ? `${resolvedInputId}-option-${activeIndex}` : undefined
 
   const choose = (station: Station) => {
     setQuery(station.name)
@@ -118,6 +120,7 @@ export function StationSearchInput({
         aria-autocomplete="list"
         aria-expanded={open}
         aria-controls={listId}
+        aria-activedescendant={activeOptionId}
         autoComplete="off"
         value={query}
         disabled={disabled}
@@ -161,6 +164,7 @@ export function StationSearchInput({
             matches.map((station, index) => (
               <button
                 key={station.id}
+                id={`${resolvedInputId}-option-${index}`}
                 type="button"
                 role="option"
                 aria-selected={index === activeIndex}

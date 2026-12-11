@@ -327,6 +327,7 @@ function round1(value: number): number {
 
 function buildEvaluation(
   data: TransitData,
+  stationMap: Map<string, Station>,
   station: Station,
   members: MemberInput[],
   memberRoutes: Map<string, Map<string, PathResult>>,
@@ -349,7 +350,7 @@ function buildEvaluation(
       memberId: member.id,
       memberName: member.name,
       fromStationId: member.stationId,
-      fromStationName: data.stations.find((item) => item.id === member.stationId)?.name ?? member.stationId,
+      fromStationName: stationMap.get(member.stationId)?.name ?? member.stationId,
       totalMinutes,
       rideMinutes: path.rideMinutes,
       extraMinutes: member.extraMinutes,
@@ -489,16 +490,25 @@ export function searchStations(data: TransitData, request: SearchRequest): Searc
     memberRoutes.set(member.id, findShortestPaths(graph, member.stationId, request.priority))
   }
 
-  const maxCounts = {} as Record<PurposeId, number>
-  for (const purpose of PURPOSE_IDS) {
-    maxCounts[purpose] = Math.max(
+  const maxCounts: Record<PurposeId, number> = PURPOSE_IDS.reduce((acc, purpose) => {
+    acc[purpose] = Math.max(
       1,
       ...data.stations.map((station) => data.osmStats[station.id]?.[purpose] ?? 0),
     )
-  }
+    return acc
+  }, {} as Record<PurposeId, number>)
 
   const evaluate = (station: Station): ScoredStation =>
-    buildEvaluation(data, station, request.members, memberRoutes, request.purposes, maxCounts, request.priority)
+    buildEvaluation(
+      data,
+      stationMap,
+      station,
+      request.members,
+      memberRoutes,
+      request.purposes,
+      maxCounts,
+      request.priority,
+    )
 
   if (request.mode === 'compare') {
     const candidateIds = request.compareStationIds ?? []

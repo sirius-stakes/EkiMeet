@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useId, useRef, useState } from 'react'
 import type { ReactNode } from 'react'
 import { Check, ChevronDown, FolderOpen, Plus, RotateCcw, Save, Users, X } from 'lucide-react'
 import type { MemberInput, Station } from '../types/transit'
@@ -46,6 +46,8 @@ function ExtraMinutesButton({
   onChange: (value: number) => void
 }) {
   const [open, setOpen] = useState(false)
+  const generatedId = useId()
+  const listId = `${generatedId}-extra-minutes`
   const containerRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -65,6 +67,7 @@ function ExtraMinutesButton({
         type="button"
         aria-haspopup="listbox"
         aria-expanded={open}
+        aria-controls={listId}
         aria-label={`追加時間 +${value}分を変更`}
         onClick={() => setOpen((current) => !current)}
         className={`flex h-9 items-center gap-1 rounded-md border px-2 text-xs font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-signal ${
@@ -79,6 +82,7 @@ function ExtraMinutesButton({
 
       {open ? (
         <div
+          id={listId}
           role="listbox"
           aria-label="追加時間"
           className="absolute right-0 z-30 mt-1 w-40 rounded-md border border-line bg-surface p-1"
